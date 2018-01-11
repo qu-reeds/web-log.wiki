@@ -10,3 +10,4 @@
 - [ ] https://www.quora.com/How-do-you-explain-Gaussian-Processes-in-laymans-terms/answer/Neil-Lawrence
 - [ ] http://www.reform.uk
 - [ ] http://www.reform.uk/reformer/thinking-on-its-own-ai-in-healthcare/
+- [x] https://thehive.ai/blog/inside-a-neural-networks-mind
