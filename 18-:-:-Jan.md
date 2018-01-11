@@ -12,3 +12,4 @@
 - [ ] http://www.reform.uk
 - [ ] http://www.reform.uk/reformer/thinking-on-its-own-ai-in-healthcare/
 - [x] https://thehive.ai/blog/inside-a-neural-networks-mind
+- [ ] http://teleported.in/posts/cyclic-learning-rate/
