@@ -14,3 +14,4 @@
 - [x] https://thehive.ai/blog/inside-a-neural-networks-mind
 - [ ] http://teleported.in/posts/cyclic-learning-rate/
 - [ ] http://www.kosurilab.org/blog/khorana
+- [x] https://tdhopper.com/blog/ten-year-endeavor/
