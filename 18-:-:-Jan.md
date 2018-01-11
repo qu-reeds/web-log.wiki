@@ -21,3 +21,4 @@
 - [x] https://nytimes.com/2017/12/02/health/uterus-transplant-baby.html
 - [x] http://time.com/5068513/superbugs-are-nearly-impossible-to-fight/
 - [ ] https://www.allaboutcircuits.com/news/the-hardware-side-of-bioinformatics-protein-sequenator-raspberry-pi-rpi/
+- [x] http://www.aihelsinki.com/on-doing-phd-with-kyunghyun-cho/
