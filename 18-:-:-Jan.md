@@ -18,4 +18,4 @@
 - [x] https://www.dataquest.io/blog/introduction-to-ensembles/
 - [ ] https://medium.com/@blaisea/do-algorithms-reveal-sexual-orientation-or-just-expose-our-stereotypes-d998fafdf477
 - [x] http://time.com/5044565/exclusive-first-u-s-baby-born-after-a-uterus-transplant/
-- [x] nytimes.com/2017/12/02/health/uterus-transplant-baby.html
+- [x] https://nytimes.com/2017/12/02/health/uterus-transplant-baby.html
