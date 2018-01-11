@@ -1,0 +1,10 @@
+## 11
+
+- [x] https://www.genomeweb.com/sequencing/roswell-biotechnologies-harnesses-molecular-electronics-chip-based-dna-sequencing
+- [ ] https://www.google.co.uk/search?q=roswell%20molecular%20electronics&tbm=nws&tbs=ar:1&cad=h
+  - `TODO:` check for in BTS schedule [qu::conf::BTS2018]
+    - https://www.prnewswire.com/news-releases/roswell-biotechnologies-to-present-at-the-biotech-showcase-2018-conference-300574802.html
+- [ ] http://docs.python-guide.org/en/latest/writing/gotchas/
+- [ ] https://www.quora.com/How-do-you-explain-Gaussian-Processes-in-laymans-terms/answer/Neil-Lawrence
+- [ ] http://www.reform.uk
+- [ ] http://www.reform.uk/reformer/thinking-on-its-own-ai-in-healthcare/
