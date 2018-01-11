@@ -8,6 +8,7 @@
 - [ ] http://www.roswellbiotech.com/
 - [ ] http://docs.python-guide.org/en/latest/writing/gotchas/
 - [ ] https://www.quora.com/How-do-you-explain-Gaussian-Processes-in-laymans-terms/answer/Neil-Lawrence
+- [x] http://www.independent.co.uk/news/health/ai-nhs-benefits-artificial-intelligence-chair-norman-lamb-reform-a8152651.html
 - [ ] http://www.reform.uk
 - [ ] http://www.reform.uk/reformer/thinking-on-its-own-ai-in-healthcare/
 - [x] https://thehive.ai/blog/inside-a-neural-networks-mind
