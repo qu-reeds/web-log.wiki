@@ -15,3 +15,5 @@
 - [ ] http://teleported.in/posts/cyclic-learning-rate/
 - [ ] http://www.kosurilab.org/blog/khorana
 - [x] https://tdhopper.com/blog/ten-year-endeavor/
+- [x] https://www.dataquest.io/blog/introduction-to-ensembles/
+- [ ] https://medium.com/@blaisea/do-algorithms-reveal-sexual-orientation-or-just-expose-our-stereotypes-d998fafdf477
