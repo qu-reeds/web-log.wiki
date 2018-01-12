@@ -22,3 +22,7 @@
 - [x] http://time.com/5068513/superbugs-are-nearly-impossible-to-fight/
 - [ ] https://www.allaboutcircuits.com/news/the-hardware-side-of-bioinformatics-protein-sequenator-raspberry-pi-rpi/
 - [x] http://www.aihelsinki.com/on-doing-phd-with-kyunghyun-cho/
+
+## 12
+
+- [ ] http://www.binpress.com/tutorial/building-a-text-editor-with-pyqt-part-one/143
