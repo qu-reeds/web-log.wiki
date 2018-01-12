@@ -26,3 +26,4 @@
 ## 12
 
 - [ ] http://www.binpress.com/tutorial/building-a-text-editor-with-pyqt-part-one/143
+' [ ] https://www.datacamp.com/community/blog/kaggle-live-coding-recap
