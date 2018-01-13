@@ -26,4 +26,8 @@
 ## 12
 
 - [ ] http://www.binpress.com/tutorial/building-a-text-editor-with-pyqt-part-one/143
-' [ ] https://www.datacamp.com/community/blog/kaggle-live-coding-recap
+- [ ] https://www.datacamp.com/community/blog/kaggle-live-coding-recap
+
+## 13
+
+- [x] https://www.farnamstreetblog.com/2017/02/naval-ravikant-reading-decision-making/
