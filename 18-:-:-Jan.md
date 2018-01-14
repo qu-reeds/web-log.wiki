@@ -35,3 +35,4 @@
 ## 14
 
 - [ ] https://research.googleblog.com/2018/01/the-google-brain-team-looking-back-on_12.html
+- [ ] https://www.dataquest.io/blog/postgres-internals/
