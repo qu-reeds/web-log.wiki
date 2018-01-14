@@ -31,3 +31,7 @@
 ## 13
 
 - [x] https://www.farnamstreetblog.com/2017/02/naval-ravikant-reading-decision-making/
+
+## 14
+
+- [ ] https://research.googleblog.com/2018/01/the-google-brain-team-looking-back-on_12.html
