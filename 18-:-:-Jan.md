@@ -42,3 +42,4 @@
 
 - [x] http://www.wired.co.uk/article/precision-medicine
 - [x] http://www.calinplesa.com/dna-synthesis-companies/
+- [ ] https://medium.com/@rudygilman/intuitive-rl-intro-to-advantage-actor-critic-a2c-4ff545978752
