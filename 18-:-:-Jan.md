@@ -37,3 +37,7 @@
 - [ ] https://research.googleblog.com/2018/01/the-google-brain-team-looking-back-on_12.html
 - [ ] https://www.dataquest.io/blog/postgres-internals/
 - [ ] http://blog.shakirm.com/2018/01/machine-learning-trick-of-the-day-7-density-ratio-trick/
+
+## 15
+
+- [x] http://www.wired.co.uk/article/precision-medicine
