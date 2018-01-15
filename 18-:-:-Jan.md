@@ -41,3 +41,4 @@
 ## 15
 
 - [x] http://www.wired.co.uk/article/precision-medicine
+- [x] http://www.calinplesa.com/dna-synthesis-companies/
