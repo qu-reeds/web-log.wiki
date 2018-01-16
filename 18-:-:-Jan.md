@@ -48,3 +48,4 @@
 ## 16
 
 - [ ] http://u.cs.biu.ac.il/~yogo/squad-vs-human.pdf
+- [ ] https://mbesancon.github.io/post/2017-09-11-graph-theory-expenses-management/
