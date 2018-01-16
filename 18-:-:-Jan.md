@@ -44,3 +44,7 @@
 - [x] http://www.calinplesa.com/dna-synthesis-companies/
 - [ ] https://medium.com/@rudygilman/intuitive-rl-intro-to-advantage-actor-critic-a2c-4ff545978752
 - [ ] http://timvieira.github.io/blog/post/2016/10/01/reversing-a-sequence-with-sublinear-space/
+
+## 16
+
+- [ ] http://u.cs.biu.ac.il/~yogo/squad-vs-human.pdf
