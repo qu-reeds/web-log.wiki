@@ -56,3 +56,4 @@
 ## 17
 
 - [ ] http://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf
+- [ ] https://icml.cc/Conferences/2017/Videos
