@@ -57,3 +57,4 @@
 
 - [ ] http://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf
 - [ ] https://icml.cc/Conferences/2017/Videos
+- [ ] https://medium.com/comet-app/review-of-deep-learning-algorithms-for-image-classification-5fdbca4a05e2
