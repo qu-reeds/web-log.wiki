@@ -52,3 +52,7 @@
 - [ ] https://medium.com/@yaroslavvb/fitting-larger-networks-into-memory-583e3c758ff9
 - [ ] https://appsilondatascience.com/blog/rstats/2018/01/16/keras.html
 - [ ] https://www.kaggle.com/learn/
+
+## 17
+
+- [ ] http://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf
