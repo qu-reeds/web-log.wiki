@@ -60,3 +60,5 @@
 - [ ] https://medium.com/comet-app/review-of-deep-learning-algorithms-for-image-classification-5fdbca4a05e2
 - [ ] http://blog.evjang.com/2018/01/nf1.html
 - [ ] http://blog.evjang.com/2018/01/nf2.html
+- [ ] https://github.com/kevinzakka/linalg
+- [ ] https://danijar.com/building-variational-auto-encoders-in-tensorflow/
