@@ -63,3 +63,7 @@
 - [ ] https://github.com/kevinzakka/linalg
 - [ ] https://danijar.com/building-variational-auto-encoders-in-tensorflow/
 - [ ] http://kateto.net/network-visualization
+
+## 18
+
+- [x] https://www.pcworld.com/article/2984716/laptop-computers/how-to-transform-your-laptop-into-a-gaming-powerhouse-with-an-external-graphics-card.html
