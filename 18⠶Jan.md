@@ -68,3 +68,4 @@
 
 - [x] https://www.pcworld.com/article/2984716/laptop-computers/how-to-transform-your-laptop-into-a-gaming-powerhouse-with-an-external-graphics-card.html
 - [x] https://curia.europa.eu/jcms/upload/docs/application/pdf/2018-01/cp180004en.pdf
+- [ ] https://towardsdatascience.com/how-to-create-data-products-that-are-magical-using-sequence-to-sequence-models-703f86a231f8
