@@ -67,3 +67,4 @@
 ## 18
 
 - [x] https://www.pcworld.com/article/2984716/laptop-computers/how-to-transform-your-laptop-into-a-gaming-powerhouse-with-an-external-graphics-card.html
+- [x] https://curia.europa.eu/jcms/upload/docs/application/pdf/2018-01/cp180004en.pdf
