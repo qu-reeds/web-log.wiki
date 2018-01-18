@@ -70,3 +70,4 @@
 - [x] https://curia.europa.eu/jcms/upload/docs/application/pdf/2018-01/cp180004en.pdf
 - [ ] https://towardsdatascience.com/how-to-create-data-products-that-are-magical-using-sequence-to-sequence-models-703f86a231f8
 - [ ] https://blog.riseml.com/introducing-riseml-a-platform-for-deep-learning-on-kubernetes-13bc4d2492d4
+- [ ] https://blog.metaflow.fr/tensorflow-a-proposal-of-good-practices-for-files-folders-and-models-architecture-f23171501ae3
