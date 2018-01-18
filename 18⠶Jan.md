@@ -47,7 +47,7 @@
 
 ## 16
 
-- [ ] http://u.cs.biu.ac.il/~yogo/squad-vs-human.pdf
+- [x] http://u.cs.biu.ac.il/~yogo/squad-vs-human.pdf
 - [ ] https://mbesancon.github.io/post/2017-09-11-graph-theory-expenses-management/
 - [ ] https://medium.com/@yaroslavvb/fitting-larger-networks-into-memory-583e3c758ff9
 - [ ] https://appsilondatascience.com/blog/rstats/2018/01/16/keras.html
