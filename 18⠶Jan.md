@@ -73,3 +73,7 @@
 - [ ] https://blog.metaflow.fr/tensorflow-a-proposal-of-good-practices-for-files-folders-and-models-architecture-f23171501ae3
 - [ ] http://www.inference.vc/sharp-vs-flat-minima-are-still-a-mystery-to-me/
 - [ ] https://www.nytimes.com/2018/01/17/technology/google-sells-ai.html
+
+## 19
+
+- [x] http://dlbasics.com/backpropagation-chapter-sneak-preview/
