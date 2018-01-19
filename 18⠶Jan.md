@@ -77,3 +77,5 @@
 ## 19
 
 - [x] http://dlbasics.com/backpropagation-chapter-sneak-preview/
+- [ ] http://pytorch.org/2018/01/19/a-year-in.html
+- [ ] https://www.kaggle.com/getting-started/47096#post271139
