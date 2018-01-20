@@ -92,3 +92,4 @@
 - [ ] http://mlexplore.org/2017/03/12/hopfield-networks-in-go/
 - [ ] http://files.fast.ai/setup/paperspace
 - [ ] http://mrhonner.com/archives/18132
+- [ ] https://vorpus.org/blog/timeouts-and-cancellation-for-humans/
