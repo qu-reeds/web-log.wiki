@@ -94,3 +94,4 @@
 - [ ] http://mrhonner.com/archives/18132
 - [ ] https://vorpus.org/blog/timeouts-and-cancellation-for-humans/
 - [ ] http://howtopython.org/en/latest/
+- [ ] https://colindcarroll.com/2018/01/20/a-summary-of-generalizing-hamiltonian-monte-carlo-with-neural-networks/
