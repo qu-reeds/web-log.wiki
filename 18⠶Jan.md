@@ -88,3 +88,4 @@
 ## 20
 
 - [ ] https://mathematical-coffees.github.io/mc11-advanced-dl/
+- [ ] https://github.com/milosgajdos83/gopfield/blob/master/hopfield/network.go
