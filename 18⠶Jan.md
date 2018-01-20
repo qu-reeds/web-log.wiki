@@ -80,3 +80,6 @@
 - [ ] http://pytorch.org/2018/01/19/a-year-in.html
 - [ ] https://www.kaggle.com/getting-started/47096#post271139
 - [ ] http://droettboom.com/blog/2018/01/18/diffable-jupyter-notebooks/
+- [ ] http://www.defmacro.org/2016/12/22/models.html
+- [ ] https://stackoverflow.com/questions/25965318/writing-wrappers-for-python-3-vs-python-2
+  - https://github.com/lmmx/devnotes/wiki/Aggdraw-Py3-wrapper(%3F)
