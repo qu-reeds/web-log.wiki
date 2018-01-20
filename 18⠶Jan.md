@@ -84,3 +84,7 @@
 - [ ] https://stackoverflow.com/questions/25965318/writing-wrappers-for-python-3-vs-python-2
   - https://github.com/lmmx/devnotes/wiki/Aggdraw-Py3-wrapper(%3F)
 - [ ] http://arogozhnikov.github.io/2016/06/24/gradient_boosting_explained.html
+
+## 20
+
+- [ ] https://mathematical-coffees.github.io/mc11-advanced-dl/
