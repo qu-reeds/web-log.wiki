@@ -93,3 +93,4 @@
 - [ ] http://files.fast.ai/setup/paperspace
 - [ ] http://mrhonner.com/archives/18132
 - [ ] https://vorpus.org/blog/timeouts-and-cancellation-for-humans/
+- [ ] http://howtopython.org/en/latest/
