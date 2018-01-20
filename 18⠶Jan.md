@@ -91,3 +91,4 @@
 - [ ] https://github.com/milosgajdos83/gopfield/blob/master/hopfield/network.go
 - [ ] http://mlexplore.org/2017/03/12/hopfield-networks-in-go/
 - [ ] http://files.fast.ai/setup/paperspace
+- [ ] http://mrhonner.com/archives/18132
