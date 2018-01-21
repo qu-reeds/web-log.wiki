@@ -104,3 +104,4 @@
 - [x] https://blog.headlandstech.com/2017/08/03/quantitative-trading-summary/
 - [ ] https://terrytao.wordpress.com/2018/01/19/the-de-bruijn-newman-constant-is-non-negativ/
 - [x] http://norvig.com/21-days.html
+- [ ] http://pu.inf.uni-tuebingen.de/users/klaeren/epigrams.html
