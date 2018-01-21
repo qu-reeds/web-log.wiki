@@ -98,3 +98,8 @@
 - [ ] https://www.quantamagazine.org/ed-boyden-a-neurobiologist-thinks-big-and-small-20180118
 - [x] https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
 - [ ] https://www.kaggle.com/learn/data-visualisation
+
+## 21
+
+- [x] https://blog.headlandstech.com/2017/08/03/quantitative-trading-summary/
+- [ ] https://terrytao.wordpress.com/2018/01/19/the-de-bruijn-newman-constant-is-non-negativ/
