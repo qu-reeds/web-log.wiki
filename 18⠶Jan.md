@@ -104,7 +104,7 @@
 - [x] https://blog.headlandstech.com/2017/08/03/quantitative-trading-summary/
 - [ ] https://terrytao.wordpress.com/2018/01/19/the-de-bruijn-newman-constant-is-non-negativ/
 - [x] http://norvig.com/21-days.html
-- [ ] http://pu.inf.uni-tuebingen.de/users/klaeren/epigrams.html
+- [x] http://pu.inf.uni-tuebingen.de/users/klaeren/epigrams.html
 - [ ] https://adamspannbauer.github.io/2017/12/24/graph-nlp-in-r/
 - [ ] https://adamspannbauer.github.io/2017/12/28/super-smash-cv/
 - [ ] https://www.pyimagesearch.com/2017/09/20/pre-configured-amazon-aws-deep-learning-ami-with-python/
