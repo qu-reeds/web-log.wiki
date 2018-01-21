@@ -97,3 +97,4 @@
 - [ ] https://colindcarroll.com/2018/01/20/a-summary-of-generalizing-hamiltonian-monte-carlo-with-neural-networks/
 - [ ] https://www.quantamagazine.org/ed-boyden-a-neurobiologist-thinks-big-and-small-20180118
 - [x] https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
+- [ ] https://www.kaggle.com/learn/data-visualisation
