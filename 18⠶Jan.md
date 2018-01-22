@@ -125,3 +125,5 @@
 - [ ] https://plus.maths.org/content/graphs-and-networks
 - [x] https://www.ukri.org/news/uks-nationally-important-research-and-innovation-infrastructure-capabilities-to-be-mapped-for-first-time/
 - [x] https://www.turing.ac.uk/media/news/professor-sir-adrian-smith-appointed-lead-alan-turing-institute/
+- [ ] https://swuyts.wordpress.com/2018/01/16/from-dna-to-bitcoin-how-i-won-the-davos-bitcoin-challenge/
+- [ ] https://www.ebi.ac.uk/about/news/press-releases/belgian-phd-student-decodes-dna-wins-bitcoin
