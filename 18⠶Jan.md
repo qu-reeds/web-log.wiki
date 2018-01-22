@@ -117,3 +117,4 @@
 
 - [ ] http://opentranscripts.org/transcript/biohackers-die/
 - [x] https://www.nytimes.com/2018/01/21/opinion/india-aadhaar-biometric-id.html
+- [x] https://www.arunrichard.com/blog/rejectiontocover
