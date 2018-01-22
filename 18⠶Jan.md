@@ -110,3 +110,4 @@
 - [ ] https://www.pyimagesearch.com/2017/09/20/pre-configured-amazon-aws-deep-learning-ami-with-python/
 - [ ] http://archive.org/stream/internationalorg00otle#page/71/mode/1up
 - [ ] https://medium.com/@muhia/8-deep-learning-best-practices-i-learned-about-in-2017-700f32409512
+- [ ] https://agd.data.gouv.fr/2018/01/12/predire-les-vols-de-voitures/
