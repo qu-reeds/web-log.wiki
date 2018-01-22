@@ -124,3 +124,4 @@
 - [ ] http://varianceexplained.org/r/digit-eda/
 - [ ] https://plus.maths.org/content/graphs-and-networks
 - [x] https://www.ukri.org/news/uks-nationally-important-research-and-innovation-infrastructure-capabilities-to-be-mapped-for-first-time/
+- [x] https://www.turing.ac.uk/media/news/professor-sir-adrian-smith-appointed-lead-alan-turing-institute/
