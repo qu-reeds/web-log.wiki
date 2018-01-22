@@ -127,3 +127,4 @@
 - [x] https://www.turing.ac.uk/media/news/professor-sir-adrian-smith-appointed-lead-alan-turing-institute/
 - [ ] https://swuyts.wordpress.com/2018/01/16/from-dna-to-bitcoin-how-i-won-the-davos-bitcoin-challenge/
 - [ ] https://www.ebi.ac.uk/about/news/press-releases/belgian-phd-student-decodes-dna-wins-bitcoin
+- [ ] https://www.tidyverse.org/articles/2018/01/fs-1.0.0/
