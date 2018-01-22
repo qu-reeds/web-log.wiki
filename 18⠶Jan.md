@@ -108,3 +108,4 @@
 - [ ] https://adamspannbauer.github.io/2017/12/24/graph-nlp-in-r/
 - [ ] https://adamspannbauer.github.io/2017/12/28/super-smash-cv/
 - [ ] https://www.pyimagesearch.com/2017/09/20/pre-configured-amazon-aws-deep-learning-ami-with-python/
+- [ ] http://archive.org/stream/internationalorg00otle#page/71/mode/1up
