@@ -132,3 +132,7 @@
 - [ ] http://white.ucc.asn.au/2017/11/20/Thread-Parallelism-in-Julia.html
 - [ ] https://github.com/keon/algorithms
 - [ ] http://blog.kaggle.com/2018/01/22/reviewing-2017-and-previewing-2018/
+
+## 23
+
+- [ ] https://youtube.com/watch?v=6DZjBcDfPHs
