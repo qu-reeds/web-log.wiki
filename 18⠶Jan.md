@@ -156,3 +156,6 @@
 - [x] https://www.project-syndicate.org/commentary/stupid-economy-declining-human-intelligence-by-harold-james-2018-01
 - [x] https://www.wired.com/story/margit-wennmachers-is-andreessen-horowitzs-secret-weapon/
 - [ ] https://www.youtube.com/watch?v=rTeqJigQoaU
+- [x] https://www.lifearc.org/lifearc-milner-therapeutics-institute-announce-new-partnership-artificial-intelligence-machine-learning-target-discovery/
+- [ ] https://hackernoon.com/doing-machine-learning-efficiently-8ba9d9bc679d
+- [ ] https://plus.google.com/u/0/113086553300459368002/posts/4JUNVA4kHxv
