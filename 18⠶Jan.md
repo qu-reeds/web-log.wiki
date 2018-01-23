@@ -147,3 +147,5 @@
 - [ ] http://pythondata.com/local-interpretable-model-agnostic-explanations-lime-python/
 - [ ] http://garybasin.com/motivation-universal-solvent/
 - [x] http://zverovich.net/2016/06/16/rst-vs-markdown.html
+- [ ] http://docutils.sourceforge.net/docs/ref/rst/roles.html
+- [ ] http://docutils.sourceforge.net/docs/ref/rst/directives.html
