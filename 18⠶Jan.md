@@ -139,3 +139,4 @@
 - [ ] http://stackabuse.com/accessing-the-twitter-api-with-python/
 - [ ] https://en.wikipedia.org/wiki/FOAF_(ontology)
 - [ ] https://www.google.co.uk/search?tbo=p&tbm=bks&q=FOAF
+- [ ] http://echorand.me/linux-system-mining-with-python.html
