@@ -140,3 +140,4 @@
 - [ ] https://en.wikipedia.org/wiki/FOAF_(ontology)
 - [ ] https://www.google.co.uk/search?tbo=p&tbm=bks&q=FOAF
 - [ ] http://echorand.me/linux-system-mining-with-python.html
+- [ ] http://matthewrocklin.com/blog/work/2016/09/12/where-to-write-prose
