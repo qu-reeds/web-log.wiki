@@ -152,3 +152,4 @@
 - [ ] https://maetl.net/notes/storyboard/generative-writing-with-cellular-automata
 - [ ] https://maetl.net/notes/storyboard/narrative-graph-models
 - [ ] https://markorodriguez.com/2013/01/09/on-graph-computing/
+- [ ] http://nautil.us/blog/why-did-a-billionaire-give-75-million-to-a-philosophy-department
