@@ -160,3 +160,4 @@
 - [ ] https://hackernoon.com/doing-machine-learning-efficiently-8ba9d9bc679d
 - [ ] https://plus.google.com/u/0/113086553300459368002/posts/4JUNVA4kHxv
 - [ ] https://medium.com/@sohaib.alam/quantum-computing-a-gaussian-wavefunction-2d0be23d77b2
+- [ ] https://medium.com/@tobywalsh/the-singularity-may-never-be-near-610988dbd34
