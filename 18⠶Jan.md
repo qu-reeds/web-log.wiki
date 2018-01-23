@@ -129,3 +129,4 @@
 - [ ] https://www.ebi.ac.uk/about/news/press-releases/belgian-phd-student-decodes-dna-wins-bitcoin
 - [ ] https://www.tidyverse.org/articles/2018/01/fs-1.0.0/
 - [ ] https://dionhaefner.github.io/2016/11/suck-less-scientific-python-part-2-efficient-number-crunching/
+- [ ] http://white.ucc.asn.au/2017/11/20/Thread-Parallelism-in-Julia.html
