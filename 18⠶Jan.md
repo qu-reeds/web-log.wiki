@@ -141,3 +141,5 @@
 - [ ] https://www.google.co.uk/search?tbo=p&tbm=bks&q=FOAF
 - [ ] http://echorand.me/linux-system-mining-with-python.html
 - [ ] http://matthewrocklin.com/blog/work/2016/09/12/where-to-write-prose
+- [ ] https://rushter.com/blog/python-class-internals/
+- [ ] http://www.pythondoeswhat.com/2018/01/none-on-left.html
