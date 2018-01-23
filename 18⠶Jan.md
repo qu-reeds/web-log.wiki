@@ -131,3 +131,4 @@
 - [ ] https://dionhaefner.github.io/2016/11/suck-less-scientific-python-part-2-efficient-number-crunching/
 - [ ] http://white.ucc.asn.au/2017/11/20/Thread-Parallelism-in-Julia.html
 - [ ] https://github.com/keon/algorithms
+- [ ] http://blog.kaggle.com/2018/01/22/reviewing-2017-and-previewing-2018/
