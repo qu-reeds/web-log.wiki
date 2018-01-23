@@ -146,3 +146,4 @@
 - [ ] http://www.pythondoeswhat.com/2018/01/none-on-left.html
 - [ ] http://pythondata.com/local-interpretable-model-agnostic-explanations-lime-python/
 - [ ] http://garybasin.com/motivation-universal-solvent/
+- [x] http://zverovich.net/2016/06/16/rst-vs-markdown.html
