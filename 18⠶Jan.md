@@ -155,3 +155,4 @@
 - [x] http://nautil.us/blog/why-did-a-billionaire-give-75-million-to-a-philosophy-department
 - [x] https://www.project-syndicate.org/commentary/stupid-economy-declining-human-intelligence-by-harold-james-2018-01
 - [x] https://www.wired.com/story/margit-wennmachers-is-andreessen-horowitzs-secret-weapon/
+- [ ] https://www.youtube.com/watch?v=rTeqJigQoaU
