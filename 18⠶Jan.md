@@ -136,3 +136,4 @@
 ## 23
 
 - [ ] https://youtube.com/watch?v=6DZjBcDfPHs
+- [ ] http://stackabuse.com/accessing-the-twitter-api-with-python/
