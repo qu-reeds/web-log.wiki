@@ -135,6 +135,7 @@
 
 ## 23
 
+- [ ] https://dynamicland.org
 - [ ] https://youtube.com/watch?v=6DZjBcDfPHs
 - [ ] http://stackabuse.com/accessing-the-twitter-api-with-python/
 - [ ] https://en.wikipedia.org/wiki/FOAF_(ontology)
