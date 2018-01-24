@@ -121,7 +121,7 @@
 - [x] https://peadarcoyle.wordpress.com/2017/07/23/avoiding-being-a-trophy-data-scientist/
 - [ ] http://agiliq.com/blog/2018/01/prime-number-binary-trex/
 - [x] https://blog.kensho.com/a-day-in-the-life-of-tony-f3f2369f5d13
-- [ ] http://varianceexplained.org/r/digit-eda/
+- [x] http://varianceexplained.org/r/digit-eda/
 - [ ] https://plus.maths.org/content/graphs-and-networks
 - [x] https://www.ukri.org/news/uks-nationally-important-research-and-innovation-infrastructure-capabilities-to-be-mapped-for-first-time/
 - [x] https://www.turing.ac.uk/media/news/professor-sir-adrian-smith-appointed-lead-alan-turing-institute/
