@@ -168,3 +168,4 @@
 - [ ] https://d.rip/thecurrent/posts/RHJvcFBvc3QtMTU4OA==
 - [x] https://software-carpentry.org/blog/2015/06/why-we-cant-have-nice-things.html
 - [ ] https://github.com/rasbt/deep-learning-book/blob/master/code/model_zoo/tensorflow_ipynb/dataset-api.ipynb
+- [ ] http://www.usrsb.in/learning-deep-learning.html
