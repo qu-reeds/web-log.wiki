@@ -166,3 +166,4 @@
 - [ ] https://www.theguardian.com/books/2018/jan/23/ursula-k-le-guin-sci-fi-fantasy-author-dies-at-88
 - [ ] https://techcrunch.com/2018/01/23/element-ai-opens-london-outpost-with-focus-on-ai-for-good/
 - [ ] https://d.rip/thecurrent/posts/RHJvcFBvc3QtMTU4OA==
+- [x] https://software-carpentry.org/blog/2015/06/why-we-cant-have-nice-things.html
