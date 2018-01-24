@@ -177,3 +177,5 @@
 - [ ] https://blog.twitter.com/engineering/en_us/topics/infrastructure/2018/Smart-Auto-Cropping-of-Images.html
 - [x] https://www.kaggle.com/rtatman/character-encodings-tips-tricks
 - [x] https://docs.google.com/presentation/d/17xwPZrnGo5xGUXf_HkxFUTAE2SPisHQd7LcRWyYCL6I/
+- [ ] http://andrewgelman.com/2018/01/24/bayes-statistics-reproducibility-talk-rutgers-430pm-mon-29-jan-2018/
+- [x] http://www.ursulakleguin.com/Note-Technology.html
