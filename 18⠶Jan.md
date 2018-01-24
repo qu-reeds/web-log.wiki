@@ -179,3 +179,4 @@
 - [x] https://docs.google.com/presentation/d/17xwPZrnGo5xGUXf_HkxFUTAE2SPisHQd7LcRWyYCL6I/
 - [ ] http://andrewgelman.com/2018/01/24/bayes-statistics-reproducibility-talk-rutgers-430pm-mon-29-jan-2018/
 - [x] http://www.ursulakleguin.com/Note-Technology.html
+- [ ] https://www.nytimes.com/2018/01/22/business/trump-tariffs-washing-machines-solar-panels.html
