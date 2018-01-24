@@ -165,3 +165,4 @@
 - [ ] https://www.newyorker.com/magazine/2016/10/17/the-fantastic-ursula-k-le-guin
 - [ ] https://www.theguardian.com/books/2018/jan/23/ursula-k-le-guin-sci-fi-fantasy-author-dies-at-88
 - [ ] https://techcrunch.com/2018/01/23/element-ai-opens-london-outpost-with-focus-on-ai-for-good/
+- [ ] https://d.rip/thecurrent/posts/RHJvcFBvc3QtMTU4OA==
