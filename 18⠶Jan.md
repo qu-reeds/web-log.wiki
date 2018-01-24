@@ -168,7 +168,12 @@
 - [ ] https://d.rip/thecurrent/posts/RHJvcFBvc3QtMTU4OA==
 - [x] https://software-carpentry.org/blog/2015/06/why-we-cant-have-nice-things.html
 - [ ] https://github.com/rasbt/deep-learning-book/blob/master/code/model_zoo/tensorflow_ipynb/dataset-api.ipynb
+
+## 24
+
 - [ ] http://www.usrsb.in/learning-deep-learning.html
 - [ ] https://ml4a.github.io/ml4a/how_neural_networks_are_trained/
 - [ ] https://blog.insightdatascience.com/how-to-solve-90-of-nlp-problems-a-step-by-step-guide-fda605278e4e
 - [ ] https://blog.twitter.com/engineering/en_us/topics/infrastructure/2018/Smart-Auto-Cropping-of-Images.html
+- [x] https://www.kaggle.com/rtatman/character-encodings-tips-tricks
+- [x] https://docs.google.com/presentation/d/17xwPZrnGo5xGUXf_HkxFUTAE2SPisHQd7LcRWyYCL6I/
