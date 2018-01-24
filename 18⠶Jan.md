@@ -169,3 +169,4 @@
 - [x] https://software-carpentry.org/blog/2015/06/why-we-cant-have-nice-things.html
 - [ ] https://github.com/rasbt/deep-learning-book/blob/master/code/model_zoo/tensorflow_ipynb/dataset-api.ipynb
 - [ ] http://www.usrsb.in/learning-deep-learning.html
+- [ ] https://ml4a.github.io/ml4a/how_neural_networks_are_trained/
