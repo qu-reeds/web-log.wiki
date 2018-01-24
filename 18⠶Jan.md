@@ -171,3 +171,4 @@
 - [ ] http://www.usrsb.in/learning-deep-learning.html
 - [ ] https://ml4a.github.io/ml4a/how_neural_networks_are_trained/
 - [ ] https://blog.insightdatascience.com/how-to-solve-90-of-nlp-problems-a-step-by-step-guide-fda605278e4e
+- [ ] https://blog.twitter.com/engineering/en_us/topics/infrastructure/2018/Smart-Auto-Cropping-of-Images.html
