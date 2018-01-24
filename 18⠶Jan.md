@@ -163,3 +163,4 @@
 - [ ] https://medium.com/@tobywalsh/the-singularity-may-never-be-near-610988dbd34
 - [ ] https://artofproblemsolving.com/articles/discrete-math
 - [ ] https://www.newyorker.com/magazine/2016/10/17/the-fantastic-ursula-k-le-guin
+- [ ] https://www.theguardian.com/books/2018/jan/23/ursula-k-le-guin-sci-fi-fantasy-author-dies-at-88
