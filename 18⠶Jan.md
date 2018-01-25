@@ -228,3 +228,4 @@
 - [ ] https://www.deconstructconf.com/blog/how-to-prepare-a-talk
 - [ ] https://aws.amazon.com/blogs/machine-learning/dive-deep-into-aws-deeplens-lambda-functions-and-the-new-model-optimizer/
 - [ ] https://www.nextplatform.com/2018/01/25/time-time-series-databases/
+- [ ] http://forums.fast.ai/t/how-do-we-use-our-model-against-a-specific-image/7661/96?u=jeremy
