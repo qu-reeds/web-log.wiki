@@ -208,3 +208,4 @@
 - [ ] http://nbviewer.jupyter.org/github/vlad17/np-learn/blob/master/presentation.ipynb
 - [ ] http://www.offconvex.org/2017/12/08/generalization1/
 - [ ] https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
+- [ ] https://github.com/azpoliak/eco
