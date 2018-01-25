@@ -213,4 +213,4 @@
 - [ ] https://becominghuman.ai/creating-intricate-art-with-neural-style-transfer-e5fee5f89481
 - [ ] https://github.com/ikostrikov/pytorch-trpo
 - [ ] https://tools.wmflabs.org/citationhunt/en?id=3dbbd8d8&cat=all
-- [ ] http://www.techuk.org/insights/news/item/12177-ethics-governance-are-key-issues-ai-enabled-world-uk-can-take-the-lead
+- [x] http://www.techuk.org/insights/news/item/12177-ethics-governance-are-key-issues-ai-enabled-world-uk-can-take-the-lead
