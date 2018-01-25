@@ -197,6 +197,10 @@
 - [ ] http://www.mit.edu/~rakhlin/papers/myths.pdf
 - [ ] http://www.bbc.co.uk/news/technology-42810678
 - [x] https://thepatrologist.com/2018/01/25/digital-nyssa-project-from-ocr-to-plain-text/
+
+## 25
+
 - [ ] https://github.com/facebookresearch/poincare-embeddings
 - [ ] https://rare-technologies.com/implementing-poincare-embeddings/
 - [ ] https://github.com/nishnik/poincare_embeddings/blob/master/poincare.py
+- [ ] https://github.com/RaRe-Technologies/gensim/blob/develop/docs/notebooks/poincare/poincare_numpy.patch
