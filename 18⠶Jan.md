@@ -211,3 +211,4 @@
 - [ ] https://github.com/azpoliak/eco
 - [ ] https://www.oxfordinsights.com/insights/2018/1/23/aistrategies
 - [ ] https://becominghuman.ai/creating-intricate-art-with-neural-style-transfer-e5fee5f89481
+- [ ] https://github.com/ikostrikov/pytorch-trpo
