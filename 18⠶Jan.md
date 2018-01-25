@@ -219,3 +219,5 @@
 - [x] https://www.numworks.com/blog/fuzzing-a-calculator/
 - [x] www.businessinsider.com/investors-arent-happy-with-theresa-may-davos-tech-speech-2018-1
 - [x] https://hackernoon.com/a-brief-tour-of-python-3-7-data-classes-22ee5e046517
+- [ ] http://www.e-flux.com/journal/77/76322/the-incomputable-and-instrumental-possibility/
+- [x] http://onlineopen.org/capital-thinks-too
