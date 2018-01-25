@@ -183,3 +183,10 @@
 - [ ] https://github.com/reshamas/fastai_deeplearn_part1/blob/master/fastai_dl_terms.md
 - [ ] https://github.com/QuantScientist/Deep-Learning-Boot-Camp/tree/master/Kaggle-PyTorch
 - [ ] https://lukeoakdenrayner.wordpress.com/2018/01/24/chexnet-an-in-depth-review/
+- [ ] https://github.com/swarm-lab/Rvision
+- [ ] http://www.mit.edu/~rakhlin/papers/myths.pdf
+- [ ] https://brohrer.github.io/how_to_interview.html
+- [ ] https://www.youtube.com/watch?v=-ejp4AvetSA
+- [x] https://register.gotowebinar.com/register/7485297428851847937
+- [ ] http://www.mit.edu/~rakhlin/papers/myths.pdf
+- [ ] http://www.bbc.co.uk/news/technology-42810678
