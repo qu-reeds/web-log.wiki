@@ -181,3 +181,4 @@
 - [x] http://www.ursulakleguin.com/Note-Technology.html
 - [ ] https://www.nytimes.com/2018/01/22/business/trump-tariffs-washing-machines-solar-panels.html
 - [ ] https://github.com/reshamas/fastai_deeplearn_part1/blob/master/fastai_dl_terms.md
+- [ ] https://github.com/QuantScientist/Deep-Learning-Boot-Camp/tree/master/Kaggle-PyTorch
