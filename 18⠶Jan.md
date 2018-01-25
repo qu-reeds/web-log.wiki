@@ -229,3 +229,4 @@
 - [ ] https://aws.amazon.com/blogs/machine-learning/dive-deep-into-aws-deeplens-lambda-functions-and-the-new-model-optimizer/
 - [ ] https://www.nextplatform.com/2018/01/25/time-time-series-databases/
 - [ ] http://forums.fast.ai/t/how-do-we-use-our-model-against-a-specific-image/7661/96?u=jeremy
+- [x] https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol49no3/html_files/Wik_and_%20Blog_7.htm
