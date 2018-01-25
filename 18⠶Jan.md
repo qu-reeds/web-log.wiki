@@ -85,6 +85,7 @@
   - https://github.com/lmmx/devnotes/wiki/Aggdraw-Py3-wrapper(%3F)
 - [ ] http://arogozhnikov.github.io/2016/06/24/gradient_boosting_explained.html
 - [ ] https://www.pyimagesearch.com/2018/01/15/started-computer-vision-deep-learning-conference/
+- [ ] http://uk.businessinsider.com/max-levchin-paypal-makes-health-routine-2018-1
 
 ## 20
 
