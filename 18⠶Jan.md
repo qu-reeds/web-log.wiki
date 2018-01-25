@@ -217,3 +217,4 @@
 - [ ] https://www.project-syndicate.org/commentary/china-digital-age-innovation-by-kai-fu-lee-and-jonathan-woetzel-2017-12
 - [ ] https://github.com/rgilman33/simple-A2C/blob/master/3_A2C-nstep-TUTORIAL.ipynb
 - [x] https://www.numworks.com/blog/fuzzing-a-calculator/
+- [x] www.businessinsider.com/investors-arent-happy-with-theresa-may-davos-tech-speech-2018-1
