@@ -209,3 +209,4 @@
 - [ ] http://www.offconvex.org/2017/12/08/generalization1/
 - [ ] https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
 - [ ] https://github.com/azpoliak/eco
+- [ ] https://www.oxfordinsights.com/insights/2018/1/23/aistrategies
