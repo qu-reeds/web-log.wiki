@@ -206,3 +206,4 @@
 - [ ] https://github.com/RaRe-Technologies/gensim/blob/develop/docs/notebooks/poincare/poincare_numpy.patch
 - [ ] http://www.marekrei.com/blog/paper-summaries/
 - [ ] http://nbviewer.jupyter.org/github/vlad17/np-learn/blob/master/presentation.ipynb
+- [ ] http://www.offconvex.org/2017/12/08/generalization1/
