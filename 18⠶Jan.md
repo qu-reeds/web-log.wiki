@@ -218,3 +218,4 @@
 - [ ] https://github.com/rgilman33/simple-A2C/blob/master/3_A2C-nstep-TUTORIAL.ipynb
 - [x] https://www.numworks.com/blog/fuzzing-a-calculator/
 - [x] www.businessinsider.com/investors-arent-happy-with-theresa-may-davos-tech-speech-2018-1
+- [x] https://hackernoon.com/a-brief-tour-of-python-3-7-data-classes-22ee5e046517
