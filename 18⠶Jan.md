@@ -201,6 +201,6 @@
 ## 25
 
 - [ ] https://github.com/facebookresearch/poincare-embeddings
-- [ ] https://rare-technologies.com/implementing-poincare-embeddings/
+- [x] https://rare-technologies.com/implementing-poincare-embeddings/
 - [ ] https://github.com/nishnik/poincare_embeddings/blob/master/poincare.py
 - [ ] https://github.com/RaRe-Technologies/gensim/blob/develop/docs/notebooks/poincare/poincare_numpy.patch
