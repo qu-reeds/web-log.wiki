@@ -216,3 +216,4 @@
 - [x] http://www.techuk.org/insights/news/item/12177-ethics-governance-are-key-issues-ai-enabled-world-uk-can-take-the-lead
 - [ ] https://www.project-syndicate.org/commentary/china-digital-age-innovation-by-kai-fu-lee-and-jonathan-woetzel-2017-12
 - [ ] https://github.com/rgilman33/simple-A2C/blob/master/3_A2C-nstep-TUTORIAL.ipynb
+- [ ] https://www.numworks.com/blog/fuzzing-a-calculator/
