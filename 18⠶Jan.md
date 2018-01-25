@@ -199,3 +199,4 @@
 - [x] https://thepatrologist.com/2018/01/25/digital-nyssa-project-from-ocr-to-plain-text/
 - [ ] https://github.com/facebookresearch/poincare-embeddings
 - [ ] https://rare-technologies.com/implementing-poincare-embeddings/
+- [ ] https://github.com/nishnik/poincare_embeddings/blob/master/poincare.py
