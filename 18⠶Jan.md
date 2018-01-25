@@ -209,7 +209,7 @@
 - [ ] http://www.offconvex.org/2017/12/08/generalization1/
 - [ ] https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
 - [ ] https://github.com/azpoliak/eco
-- [ ] https://www.oxfordinsights.com/insights/2018/1/23/aistrategies
+- [x] https://www.oxfordinsights.com/insights/2018/1/23/aistrategies
 - [ ] https://becominghuman.ai/creating-intricate-art-with-neural-style-transfer-e5fee5f89481
 - [ ] https://github.com/ikostrikov/pytorch-trpo
 - [ ] https://tools.wmflabs.org/citationhunt/en?id=3dbbd8d8&cat=all
