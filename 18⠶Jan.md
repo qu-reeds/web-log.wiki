@@ -224,3 +224,4 @@
 - [ ] https://medium.com/@ageitgey/learn-how-to-use-static-type-checking-in-python-3-6-in-10-minutes-12c86d72677b
 - [ ] https://pydantic-docs.helpmanual.io/
 - [x] https://www.nytimes.com/2018/01/25/opinion/artificial-intelligence-black-box.html
+- [x] https://www.wsj.com/articles/regulators-are-looking-at-cryptocurrency-1516836363
