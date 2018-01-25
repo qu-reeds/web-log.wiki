@@ -190,3 +190,4 @@
 - [x] https://register.gotowebinar.com/register/7485297428851847937
 - [ ] http://www.mit.edu/~rakhlin/papers/myths.pdf
 - [ ] http://www.bbc.co.uk/news/technology-42810678
+- [x] https://thepatrologist.com/2018/01/25/digital-nyssa-project-from-ocr-to-plain-text/
