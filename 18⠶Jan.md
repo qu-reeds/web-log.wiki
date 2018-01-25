@@ -226,3 +226,4 @@
 - [x] https://www.nytimes.com/2018/01/25/opinion/artificial-intelligence-black-box.html
 - [x] https://www.wsj.com/articles/regulators-are-looking-at-cryptocurrency-1516836363
 - [ ] https://www.deconstructconf.com/blog/how-to-prepare-a-talk
+- [ ] https://aws.amazon.com/blogs/machine-learning/dive-deep-into-aws-deeplens-lambda-functions-and-the-new-model-optimizer/
