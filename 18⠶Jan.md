@@ -133,6 +133,10 @@
 - [ ] http://white.ucc.asn.au/2017/11/20/Thread-Parallelism-in-Julia.html
 - [ ] https://github.com/keon/algorithms
 - [ ] http://blog.kaggle.com/2018/01/22/reviewing-2017-and-previewing-2018/
+- [ ] https://github.com/paperscape/paperscape-mapclient
+- [x] https://www.blog.google/topics/google-europe/making-frances-digital-potential-work-everyone/
+- [ ] http://docutils.sourceforge.net/rst.html
+- [ ] http://docutils.sourceforge.net/docs/user/rst/quickstart.html
 
 ## 23
 
