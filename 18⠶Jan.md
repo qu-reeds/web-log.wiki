@@ -230,3 +230,5 @@
 - [ ] https://www.nextplatform.com/2018/01/25/time-time-series-databases/
 - [ ] http://forums.fast.ai/t/how-do-we-use-our-model-against-a-specific-image/7661/96?u=jeremy
 - [x] https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol49no3/html_files/Wik_and_%20Blog_7.htm
+- [x] https://thesocietypages.org/cyborgology/2018/01/25/fintech-aadhaar-and-identity-in-india/
+- [x] https://thesocietypages.org/cyborgology/2018/01/24/losing-access/
