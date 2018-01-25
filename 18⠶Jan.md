@@ -205,3 +205,4 @@
 - [ ] https://github.com/nishnik/poincare_embeddings/blob/master/poincare.py
 - [ ] https://github.com/RaRe-Technologies/gensim/blob/develop/docs/notebooks/poincare/poincare_numpy.patch
 - [ ] http://www.marekrei.com/blog/paper-summaries/
+- [ ] http://nbviewer.jupyter.org/github/vlad17/np-learn/blob/master/presentation.ipynb
