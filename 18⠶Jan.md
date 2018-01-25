@@ -214,3 +214,4 @@
 - [ ] https://github.com/ikostrikov/pytorch-trpo
 - [ ] https://tools.wmflabs.org/citationhunt/en?id=3dbbd8d8&cat=all
 - [x] http://www.techuk.org/insights/news/item/12177-ethics-governance-are-key-issues-ai-enabled-world-uk-can-take-the-lead
+- [ ] https://www.project-syndicate.org/commentary/china-digital-age-innovation-by-kai-fu-lee-and-jonathan-woetzel-2017-12
