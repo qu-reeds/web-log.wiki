@@ -247,3 +247,4 @@
 - [ ] https://diego.codes/post/som-tsp/
 - [ ] https://github.com/DiegoVicen/som-tsp
 - [ ] https://github.com/riannevdberg/gc-mc
+- [ ] https://medium.com/seldon-open-source-machine-learning/introducing-seldon-core-machine-learning-deployment-for-kubernetes-e10e94c19fd8
