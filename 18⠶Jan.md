@@ -238,3 +238,4 @@
 
 ## 26
 
+- [ ] http://www.argmin.net/2018/01/25/optics/
