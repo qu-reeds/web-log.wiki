@@ -253,3 +253,5 @@
 - [ ] https://asrp.github.io/blog/gui_toolkit
 - [ ] https://www.ft.com/content/6136590a-e0ea-11e7-a0d4-0944c5f49e46
 - [ ] https://zachholman.com/posts/slide-design-for-developers/
+- [ ] https://mirage.io/blog/introducing-irmin
+- [ ] http://gazagnaire.org/pub/2018.01.JFLA-MirageOS.pdf
