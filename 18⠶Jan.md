@@ -243,3 +243,4 @@
 - [x] https://www.gov.uk/government/speeches/reimagining-policy-making-for-4ir-closing-speech
 - [ ] https://docs.google.com/spreadsheets/d/1DnfJPZDhrDEB2LTDsqrI4UF-iFtps0LhjjYPBoXJQAc/
 - [x] https://design.google/library/ux-ai/
+- [ ] http://www.inference.vc/generalization-and-the-fisher-rao-norm-2/
