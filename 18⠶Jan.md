@@ -244,3 +244,4 @@
 - [ ] https://docs.google.com/spreadsheets/d/1DnfJPZDhrDEB2LTDsqrI4UF-iFtps0LhjjYPBoXJQAc/
 - [x] https://design.google/library/ux-ai/
 - [ ] http://www.inference.vc/generalization-and-the-fisher-rao-norm-2/
+- [ ] https://diego.codes/post/som-tsp/
