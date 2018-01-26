@@ -256,3 +256,4 @@
 - [ ] https://mirage.io/blog/introducing-irmin
 - [ ] http://gazagnaire.org/pub/2018.01.JFLA-MirageOS.pdf
 - [ ] http://kaylinwalker.com/tidy-text-beer/
+- [ ] https://blog.acolyer.org/2018/01/26/a-practitioners-guide-to-reading-programming-languages-papers/
