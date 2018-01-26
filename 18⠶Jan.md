@@ -234,3 +234,6 @@
 - [x] https://thesocietypages.org/cyborgology/2018/01/24/losing-access/
 - [ ] https://opensource.com/article/17/12/tensorflow-image-classification-part-1
 - [ ] https://opensource.com/article/17/12/how-to-tensorboard
+
+## 26
+
