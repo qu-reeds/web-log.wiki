@@ -235,7 +235,7 @@
 - [ ] https://opensource.com/article/17/12/tensorflow-image-classification-part-1
 - [ ] https://opensource.com/article/17/12/how-to-tensorboard
 - [x] https://techcrunch.com/2018/01/25/sothebys-acquires-thread-genius-to-build-its-image-recognition-and-recommendation-tech/
+- [ ] http://www.argmin.net/2018/01/25/optics/
 
 ## 26
 
-- [ ] http://www.argmin.net/2018/01/25/optics/
