@@ -255,3 +255,4 @@
 - [ ] https://zachholman.com/posts/slide-design-for-developers/
 - [ ] https://mirage.io/blog/introducing-irmin
 - [ ] http://gazagnaire.org/pub/2018.01.JFLA-MirageOS.pdf
+- [ ] http://kaylinwalker.com/tidy-text-beer/
