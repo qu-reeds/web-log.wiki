@@ -251,3 +251,4 @@
 - [ ] http://www.learnopencv.com/deep-learning-using-keras-the-basics/
 - [x] http://www.paperplanes.de/2017/3/24/productivity-workflows-for-managers.html
 - [ ] https://asrp.github.io/blog/gui_toolkit
+- [x] https://www.ft.com/content/6136590a-e0ea-11e7-a0d4-0944c5f49e46
