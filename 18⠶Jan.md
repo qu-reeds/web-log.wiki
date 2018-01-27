@@ -276,3 +276,4 @@
 - [ ] https://kkulma.github.io/2018-01-26-Trump-VS-Clinton-Interpretable-Text-Classifier/
 - [ ] https://open.nytimes.com/talking-technology-nick-rockwell-charity-majors-2acad1690dcf
 - [ ] https://medium.com/center-for-data-science/demystifying-deep-learning-f954de6432ef
+- [ ] http://matthewrocklin.com/blog/work/2018/01/27/write-dumb-code
