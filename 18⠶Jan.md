@@ -272,4 +272,4 @@
 
 ## 27
 
-- [ ] https://open.nytimes.com/talking-technology-nick-rockwell-charity-majors-2acad1690dcf
+- [x] https://open.nytimes.com/talking-technology-nick-rockwell-charity-majors-2acad1690dcf
