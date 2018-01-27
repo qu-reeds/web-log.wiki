@@ -283,3 +283,5 @@
 - [ ] https://ntguardian.wordpress.com/2018/01/26/r-function-simulating-gaussian-processes/
 - [ ] https://techandmortals.wordpress.com/2018/01/27/kaggle-learn-review-there-is-a-deep-learning-track-and-it-is-worth-your-time/
 - [ ] https://medium.com/@datamonsters/artificial-neural-networks-for-natural-language-processing-part-1-64ca9ebfa3b2
+- [ ] http://planet-vie.ens.fr/article/2490/neurogenese-adulte-mammiferes
+- [ ] 
