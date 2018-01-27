@@ -267,3 +267,4 @@
 - [ ] https://developers.googleblog.com/2018/01/announcing-tensorflow-15.html
 - [ ] https://github.com/rasbt/deep-learning-book/blob/master/code/model_zoo/pytorch_ipynb/manual-gradients.ipynb
 - [ ] https://aws.amazon.com/blogs/machine-learning/deploy-a-web-ui-for-your-chatbot/
+- [ ] http://michaeltoth.me/sentiment-analysis-of-warren-buffetts-letters-to-shareholders.html
