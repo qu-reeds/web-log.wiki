@@ -269,3 +269,7 @@
 - [ ] https://aws.amazon.com/blogs/machine-learning/deploy-a-web-ui-for-your-chatbot/
 - [ ] http://michaeltoth.me/sentiment-analysis-of-warren-buffetts-letters-to-shareholders.html
 - [ ] http://web.expasy.org/spotlight/back_issues/199/
+
+## 27
+
+- [ ] https://open.nytimes.com/talking-technology-nick-rockwell-charity-majors-2acad1690dcf
