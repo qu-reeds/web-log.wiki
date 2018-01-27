@@ -258,3 +258,4 @@
 - [ ] http://kaylinwalker.com/tidy-text-beer/
 - [ ] https://blog.acolyer.org/2018/01/26/a-practitioners-guide-to-reading-programming-languages-papers/
 - [ ] https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
+- [ ] https://en.wikipedia.org/wiki/Arthur_Samuel
