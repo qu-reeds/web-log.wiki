@@ -281,3 +281,4 @@
 - [ ] https://www.nytimes.com/2014/12/26/business/mba-programs-start-to-follow-silicon-valley-into-the-data-age.html
 - [ ] https://towardsdatascience.com/various-implementations-of-collaborative-filtering-100385c6dfe0
 - [ ] https://ntguardian.wordpress.com/2018/01/26/r-function-simulating-gaussian-processes/
+- [ ] https://techandmortals.wordpress.com/2018/01/27/kaggle-learn-review-there-is-a-deep-learning-track-and-it-is-worth-your-time/
