@@ -291,3 +291,4 @@
 - [ ] https://glyph.twistedmatrix.com/2016/08/attrs.html
 - [ ] http://www.wired.co.uk/article/theresa-may-davos-artificial-intelligence-centre-for-data-ethics-and-innovation
 - [ ] https://www.scientificamerican.com/article/as-luck-would-have-it/
+- [ ] https://jhubiostatistics.shinyapps.io/cast_spells/
