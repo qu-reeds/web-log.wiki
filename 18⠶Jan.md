@@ -292,3 +292,4 @@
 - [ ] http://www.wired.co.uk/article/theresa-may-davos-artificial-intelligence-centre-for-data-ethics-and-innovation
 - [ ] https://www.scientificamerican.com/article/as-luck-would-have-it/
 - [ ] https://jhubiostatistics.shinyapps.io/cast_spells/
+- [ ] http://www.spiegel.de/international/europe/french-president-macron-has-an-ambitious-foreign-policy-a-1189482-amp.html
