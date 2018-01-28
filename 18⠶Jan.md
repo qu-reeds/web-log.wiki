@@ -289,3 +289,4 @@
 - [ ] https://github.com/asanakoy/kaggle_carvana_segmentation/blob/master/albu/src/transforms.py
 - [ ] https://nemethgergely.com/puppeteer-browser-automation/
 - [ ] https://glyph.twistedmatrix.com/2016/08/attrs.html
+- [ ] http://www.wired.co.uk/article/theresa-may-davos-artificial-intelligence-centre-for-data-ethics-and-innovation
