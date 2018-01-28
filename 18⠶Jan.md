@@ -285,3 +285,4 @@
 - [ ] https://medium.com/@datamonsters/artificial-neural-networks-for-natural-language-processing-part-1-64ca9ebfa3b2
 - [ ] http://rohanvarma.me/Word2Vec/
 - [ ] https://ermongroup.github.io/blog/rademacher/
+- [ ] https://hackernoon.com/8-deep-learning-best-practices-i-learned-about-in-2017-700f32409512
