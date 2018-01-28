@@ -288,3 +288,4 @@
 - [ ] https://hackernoon.com/8-deep-learning-best-practices-i-learned-about-in-2017-700f32409512
 - [ ] https://github.com/asanakoy/kaggle_carvana_segmentation/blob/master/albu/src/transforms.py
 - [ ] https://nemethgergely.com/puppeteer-browser-automation/
+- [ ] https://glyph.twistedmatrix.com/2016/08/attrs.html
