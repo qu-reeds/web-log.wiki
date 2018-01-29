@@ -320,3 +320,4 @@
 - [ ] http://introtodeeplearning.com/#schedule
 - [ ] https://www.slideshare.net/mobile/lbiewald/deep-learning-in-the-real-world
 - [ ] https://github.com/RaRe-Technologies/gensim-data
+- [ ] https://github.com/rasbt/deep-learning-book/
