@@ -325,3 +325,4 @@
 - [ ] http://maazinansari.com/posts/despacito-1/
 - [ ] http://veekaybee.github.io/2018/01/28/working-with-aws/
 - [ ] http://fomoro.com/tools/receptive-fields/#3,1,1,VALID;3,1,1,VALID;3,1,1,VALID
+- [ ] http://newsletter.ruder.io/issues/nlp-news-poincare-embeddings-trolling-trolls-a2c-comic-general-ai-challenge-heuristics-for-writing-year-of-pytorch-blazingtext-maskgan-moments-in-time-92072
