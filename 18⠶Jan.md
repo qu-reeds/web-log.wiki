@@ -309,6 +309,7 @@
 
 ## 29
 
+- [ ] https://www.hpcwire.com/2018/01/29/idc-view-inspur-leading-ai-infrastructure-development/
 - [ ] https://insights.dice.com/2017/08/07/7-top-python-gui-frameworks-for-2017-2
 - [ ] https://pyforms.readthedocs.io/en/v2.0/getting-started/the-basic/
 - [ ] https://docs.python.org/3/library/pathlib.html
@@ -318,3 +319,4 @@
 - [ ] https://deepmind.com/blog/learning-explanatory-rules-noisy-data/
 - [ ] http://introtodeeplearning.com/#schedule
 - [ ] https://www.slideshare.net/mobile/lbiewald/deep-learning-in-the-real-world
+- [ ] https://github.com/RaRe-Technologies/gensim-data
