@@ -323,3 +323,5 @@
 - [ ] https://github.com/rasbt/deep-learning-book/
 - [ ] https://blog.keras.io/building-a-simple-keras-deep-learning-rest-api.html
 - [ ] http://maazinansari.com/posts/despacito-1/
+- [ ] http://veekaybee.github.io/2018/01/28/working-with-aws/
+- [ ] http://fomoro.com/tools/receptive-fields/#3,1,1,VALID;3,1,1,VALID;3,1,1,VALID
