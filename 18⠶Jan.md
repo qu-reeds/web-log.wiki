@@ -336,3 +336,6 @@
 - [ ] http://ndres.me/kaggle-past-solutions/
 - [ ] http://course.fast.ai/
 - [ ] https://github.com/khanhnamle1994/neural-nets
+- [ ] http://www.fast.ai/2018/01/26/v2-launch/
+- [ ] https://en.wikipedia.org/wiki/Stochastic_approximation
+- [ ] https://en.wikipedia.org/wiki/Stochastic_gradient_descent
