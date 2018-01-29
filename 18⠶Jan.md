@@ -335,3 +335,4 @@
 - [ ] https://www.linkedin.com/pulse/what-main-difference-between-word2vec-fasttext-federico-cesconi/
 - [ ] http://ndres.me/kaggle-past-solutions/
 - [ ] http://course.fast.ai/
+- [ ] https://github.com/khanhnamle1994/neural-nets
