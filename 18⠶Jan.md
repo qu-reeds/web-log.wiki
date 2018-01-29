@@ -321,3 +321,4 @@
 - [ ] https://www.slideshare.net/mobile/lbiewald/deep-learning-in-the-real-world
 - [ ] https://github.com/RaRe-Technologies/gensim-data
 - [ ] https://github.com/rasbt/deep-learning-book/
+- [ ] https://blog.keras.io/building-a-simple-keras-deep-learning-rest-api.html
