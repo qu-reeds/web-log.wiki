@@ -301,3 +301,4 @@
 - [ ] https://rinzewind.org/blog-en/2018/replicating-the-new-york-times-bot-twitter-analysis-with-r-and-python.html
 - [ ] https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86
 - [ ] http://approximatelycorrect.com/2018/01/29/heuristics-technical-scientific-writing-machine-learning-perspective/
+- [ ] https://www.datasciencecentral.com/profiles/blogs/inside-the-balck-box-2
