@@ -298,3 +298,4 @@
 - [ ] http://www.spiegel.de/international/europe/french-president-macron-has-an-ambitious-foreign-policy-a-1189482-amp.html
 - [ ] https://blogs.msdn.microsoft.com/yizhang/2018/01/27/calling-c-functions-from-python-part-2-writing-cpython-extensions-using-pythonc-api/
 - [ ] https://rinzewind.org/blog-en/2018/replicating-the-new-york-times-bot-twitter-analysis-with-r-and-python.html
+- [ ] https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86
