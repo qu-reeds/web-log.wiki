@@ -327,3 +327,4 @@
 - [ ] http://fomoro.com/tools/receptive-fields/#3,1,1,VALID;3,1,1,VALID;3,1,1,VALID
 - [ ] http://newsletter.ruder.io/issues/nlp-news-poincare-embeddings-trolling-trolls-a2c-comic-general-ai-challenge-heuristics-for-writing-year-of-pytorch-blazingtext-maskgan-moments-in-time-92072
 - [ ] https://news.bitcoin.com/us-government-scientists-technically-bitcoin-is-a-fork-and-bitcoin-cash-is-the-original-blockchain/
+- [ ] https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
