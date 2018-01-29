@@ -317,3 +317,4 @@
 - [ ] https://youtube.com/watch?v=LlzVlqVzeD8
 - [ ] https://deepmind.com/blog/learning-explanatory-rules-noisy-data/
 - [ ] http://introtodeeplearning.com/#schedule
+- [ ] https://www.slideshare.net/mobile/lbiewald/deep-learning-in-the-real-world
