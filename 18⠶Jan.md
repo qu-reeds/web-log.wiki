@@ -303,3 +303,4 @@
 - [ ] http://approximatelycorrect.com/2018/01/29/heuristics-technical-scientific-writing-machine-learning-perspective/
 - [ ] https://www.datasciencecentral.com/profiles/blogs/inside-the-balck-box-2
 - [ ] https://www.kdnuggets.com/2017/03/working-numpy-matrices.html
+- [ ] https://medium.com/@mtrajan/naval-is-a-honeypot-for-first-principle-thinkers-186db49cb4c3
