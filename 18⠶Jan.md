@@ -316,3 +316,4 @@
 - [ ] https://github.com/pymc-devs/pymc3/releases/tag/v3.3
 - [ ] https://youtube.com/watch?v=LlzVlqVzeD8
 - [ ] https://deepmind.com/blog/learning-explanatory-rules-noisy-data/
+- [ ] http://introtodeeplearning.com/#schedule
