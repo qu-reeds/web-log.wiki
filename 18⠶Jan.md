@@ -329,3 +329,4 @@
 - [ ] https://news.bitcoin.com/us-government-scientists-technically-bitcoin-is-a-fork-and-bitcoin-cash-is-the-original-blockchain/
 - [ ] https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
 - [ ] https://blog.acolyer.org/2018/01/29/the-paradigms-of-programming/
+- [ ] https://hackernoon.com/launch-a-gpu-backed-google-compute-engine-instance-and-setup-tensorflow-keras-and-jupyter-902369ed5272
