@@ -322,3 +322,4 @@
 - [ ] https://github.com/RaRe-Technologies/gensim-data
 - [ ] https://github.com/rasbt/deep-learning-book/
 - [ ] https://blog.keras.io/building-a-simple-keras-deep-learning-rest-api.html
+- [ ] http://maazinansari.com/posts/despacito-1/
