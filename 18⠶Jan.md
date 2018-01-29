@@ -302,3 +302,4 @@
 - [ ] https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86
 - [ ] http://approximatelycorrect.com/2018/01/29/heuristics-technical-scientific-writing-machine-learning-perspective/
 - [ ] https://www.datasciencecentral.com/profiles/blogs/inside-the-balck-box-2
+- [ ] https://www.kdnuggets.com/2017/03/working-numpy-matrices.html
