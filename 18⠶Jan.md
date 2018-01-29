@@ -332,3 +332,4 @@
 - [ ] https://hackernoon.com/launch-a-gpu-backed-google-compute-engine-instance-and-setup-tensorflow-keras-and-jupyter-902369ed5272
 - [ ] https://medium.com/@josecamachocollados/on-the-contribution-of-neural-networks-and-word-embeddings-in-natural-language-processing-c8bb1b85c61c
 - [ ] https://www.datasciencecentral.com/profiles/blogs/learning-binary-classification-by-simulations
+- [ ] https://www.linkedin.com/pulse/what-main-difference-between-word2vec-fasttext-federico-cesconi/
