@@ -304,3 +304,4 @@
 - [ ] https://www.datasciencecentral.com/profiles/blogs/inside-the-balck-box-2
 - [ ] https://www.kdnuggets.com/2017/03/working-numpy-matrices.html
 - [ ] https://medium.com/@mtrajan/naval-is-a-honeypot-for-first-principle-thinkers-186db49cb4c3
+- [ ] http://lithub.com/how-academics-survive-the-writing-grind-some-anecdotal-advice/
