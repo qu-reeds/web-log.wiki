@@ -306,3 +306,4 @@
 - [ ] https://medium.com/@mtrajan/naval-is-a-honeypot-for-first-principle-thinkers-186db49cb4c3
 - [ ] http://lithub.com/how-academics-survive-the-writing-grind-some-anecdotal-advice/
 - [ ] https://entitleblog.org/2017/03/09/the-boomerang-of-green-gentrification-an-interview-with-isabelle-anguelovski/
+- [ ] https://insights.dice.com/2017/08/07/7-top-python-gui-frameworks-for-2017-2
