@@ -334,3 +334,4 @@
 - [ ] https://www.datasciencecentral.com/profiles/blogs/learning-binary-classification-by-simulations
 - [ ] https://www.linkedin.com/pulse/what-main-difference-between-word2vec-fasttext-federico-cesconi/
 - [ ] http://ndres.me/kaggle-past-solutions/
+- [ ] http://course.fast.ai/
