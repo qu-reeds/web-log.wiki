@@ -330,3 +330,4 @@
 - [ ] https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
 - [ ] https://blog.acolyer.org/2018/01/29/the-paradigms-of-programming/
 - [ ] https://hackernoon.com/launch-a-gpu-backed-google-compute-engine-instance-and-setup-tensorflow-keras-and-jupyter-902369ed5272
+- [ ] https://medium.com/@josecamachocollados/on-the-contribution-of-neural-networks-and-word-embeddings-in-natural-language-processing-c8bb1b85c61c
