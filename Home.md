@@ -1,5 +1,7 @@
 Welcome to the web-log wiki!
 
+# Entries
+
 ## ⑱
 
 - [[18⠶Jan]]
