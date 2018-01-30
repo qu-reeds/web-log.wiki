@@ -344,3 +344,6 @@
 - [ ] https://lukeoakdenrayner.wordpress.com/2018/01/07/the-philosophical-argument-for-using-roc-curves/
 - [ ] https://www.wired.com/story/dont-make-ai-artificially-stupid-in-the-name-of-transparency/
 - [ ] https://medium.com/berkman-klein-center/optimization-over-explanation-41ecb135763d
+- [ ] http://mkremins.github.io/blog/learning-machine-learning/
+- [ ] http://polaris.gseis.ucla.edu/pagre/critical.html
+- [ ] https://drive.google.com/file/d/1h8csVOpOaszq89XQtetpEOnVegKy03KN/view
