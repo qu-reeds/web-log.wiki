@@ -8,6 +8,6 @@ Welcome to the web-log wiki!
 
 # Sibling logs
 
-- [bio](https://github.com/qu-reeds/bio-log/wiki/) (Biosci)
-- [inf](https://github.com/qu-reeds/inf-log/wiki/) (News)
-- [lus](https://github.com/qu-reeds/lus-log/wiki/) (French)
+- [`web`](https://github.com/qu-reeds/bio-log/wiki/) (Bioscience)
+- [`inf`](https://github.com/qu-reeds/inf-log/wiki/) (News outlets)
+- [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
