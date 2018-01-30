@@ -1,15 +1,10 @@
 ## 11
 
-- [ ] http://docs.python-guide.org/en/latest/writing/gotchas/
-- [ ] https://www.quora.com/How-do-you-explain-Gaussian-Processes-in-laymans-terms/answer/Neil-Lawrence
-- [ ] http://www.reform.uk
-- [ ] http://www.reform.uk/reformer/thinking-on-its-own-ai-in-healthcare/
 - [x] https://thehive.ai/blog/inside-a-neural-networks-mind
 - [ ] http://teleported.in/posts/cyclic-learning-rate/
 - [x] https://tdhopper.com/blog/ten-year-endeavor/
 - [x] https://www.dataquest.io/blog/introduction-to-ensembles/
 - [ ] https://medium.com/@blaisea/do-algorithms-reveal-sexual-orientation-or-just-expose-our-stereotypes-d998fafdf477
-- [x] http://www.aihelsinki.com/on-doing-phd-with-kyunghyun-cho/
 
 ## 12
 
@@ -37,12 +32,10 @@
 - [ ] https://mbesancon.github.io/post/2017-09-11-graph-theory-expenses-management/
 - [ ] https://medium.com/@yaroslavvb/fitting-larger-networks-into-memory-583e3c758ff9
 - [ ] https://appsilondatascience.com/blog/rstats/2018/01/16/keras.html
-- [ ] https://www.kaggle.com/learn/
 
 ## 17
 
 - [ ] http://martin.zinkevich.org/rules_of_ml/rules_of_ml.pdf
-- [ ] https://icml.cc/Conferences/2017/Videos
 - [ ] https://medium.com/comet-app/review-of-deep-learning-algorithms-for-image-classification-5fdbca4a05e2
 - [ ] http://blog.evjang.com/2018/01/nf1.html
 - [ ] http://blog.evjang.com/2018/01/nf2.html
@@ -59,26 +52,16 @@
 
 ## 19
 
-- [x] http://dlbasics.com/backpropagation-chapter-sneak-preview/
 - [ ] http://pytorch.org/2018/01/19/a-year-in.html
-- [ ] https://www.kaggle.com/getting-started/47096#post271139
 - [ ] http://droettboom.com/blog/2018/01/18/diffable-jupyter-notebooks/
-- [ ] http://www.defmacro.org/2016/12/22/models.html
-- [ ] https://stackoverflow.com/questions/25965318/writing-wrappers-for-python-3-vs-python-2
-  - https://github.com/lmmx/devnotes/wiki/Aggdraw-Py3-wrapper(%3F)
-- [ ] http://arogozhnikov.github.io/2016/06/24/gradient_boosting_explained.html
 - [ ] https://www.pyimagesearch.com/2018/01/15/started-computer-vision-deep-learning-conference/
 
 ## 20
 
 - [ ] https://mathematical-coffees.github.io/mc11-advanced-dl/
 - [ ] http://mlexplore.org/2017/03/12/hopfield-networks-in-go/
-- [ ] http://mrhonner.com/archives/18132
-- [ ] https://vorpus.org/blog/timeouts-and-cancellation-for-humans/
-- [ ] http://howtopython.org/en/latest/
 - [ ] https://colindcarroll.com/2018/01/20/a-summary-of-generalizing-hamiltonian-monte-carlo-with-neural-networks/
 - [x] https://plus.google.com/101584889282878921052/posts/d3vV7RRKGzk
-- [ ] https://www.kaggle.com/learn/data-visualisation
 
 ## 21
 
@@ -88,9 +71,7 @@
 - [x] http://pu.inf.uni-tuebingen.de/users/klaeren/epigrams.html
 - [ ] https://adamspannbauer.github.io/2017/12/24/graph-nlp-in-r/
 - [ ] https://adamspannbauer.github.io/2017/12/28/super-smash-cv/
-- [ ] https://www.pyimagesearch.com/2017/09/20/pre-configured-amazon-aws-deep-learning-ami-with-python/
 - [ ] http://archive.org/stream/internationalorg00otle#page/71/mode/1up
-- [ ] https://medium.com/@muhia/8-deep-learning-best-practices-i-learned-about-in-2017-700f32409512
 
 ## 22
 
@@ -98,184 +79,101 @@
 - [x] https://peadarcoyle.wordpress.com/2017/07/23/avoiding-being-a-trophy-data-scientist/
 - [ ] http://agiliq.com/blog/2018/01/prime-number-binary-trex/
 - [x] https://blog.kensho.com/a-day-in-the-life-of-tony-f3f2369f5d13
-- [x] http://varianceexplained.org/r/digit-eda/
-- [ ] https://plus.maths.org/content/graphs-and-networks
-- [x] https://www.ukri.org/news/uks-nationally-important-research-and-innovation-infrastructure-capabilities-to-be-mapped-for-first-time/
-- [x] https://www.turing.ac.uk/media/news/professor-sir-adrian-smith-appointed-lead-alan-turing-institute/
-- [ ] https://www.tidyverse.org/articles/2018/01/fs-1.0.0/
-- [ ] https://dionhaefner.github.io/2016/11/suck-less-scientific-python-part-2-efficient-number-crunching/
-- [ ] http://white.ucc.asn.au/2017/11/20/Thread-Parallelism-in-Julia.html
 - [ ] http://blog.kaggle.com/2018/01/22/reviewing-2017-and-previewing-2018/
-- [x] https://www.blog.google/topics/google-europe/making-frances-digital-potential-work-everyone/
-- [ ] http://docutils.sourceforge.net/rst.html
-- [ ] http://docutils.sourceforge.net/docs/user/rst/quickstart.html
 
 ## 23
 
 - [ ] https://dynamicland.org
-- [ ] http://stackabuse.com/accessing-the-twitter-api-with-python/
-- [ ] https://en.wikipedia.org/wiki/FOAF_(ontology)
-- [ ] https://www.google.co.uk/search?tbo=p&tbm=bks&q=FOAF
-- [ ] http://echorand.me/linux-system-mining-with-python.html
 - [x] http://matthewrocklin.com/blog/work/2016/09/12/where-to-write-prose
-- [ ] https://rushter.com/blog/python-class-internals/
-- [ ] http://www.pythondoeswhat.com/2018/01/none-on-left.html
-- [ ] http://pythondata.com/local-interpretable-model-agnostic-explanations-lime-python/
 - [ ] http://garybasin.com/motivation-universal-solvent/
-- [x] http://zverovich.net/2016/06/16/rst-vs-markdown.html
-- [ ] http://docutils.sourceforge.net/docs/ref/rst/roles.html
-- [ ] http://docutils.sourceforge.net/docs/ref/rst/directives.html
-- [ ] https://maetl.net/notes/storyboard/generative-writing-with-cellular-automata
-- [ ] https://maetl.net/notes/storyboard/narrative-graph-models
 - [ ] https://markorodriguez.com/2013/01/09/on-graph-computing/
 - [x] https://www.lifearc.org/lifearc-milner-therapeutics-institute-announce-new-partnership-artificial-intelligence-machine-learning-target-discovery/
-- [ ] https://hackernoon.com/doing-machine-learning-efficiently-8ba9d9bc679d
 - [ ] https://plus.google.com/u/0/113086553300459368002/posts/4JUNVA4kHxv
 - [ ] https://medium.com/@sohaib.alam/quantum-computing-a-gaussian-wavefunction-2d0be23d77b2
 - [ ] https://medium.com/@tobywalsh/the-singularity-may-never-be-near-610988dbd34
 - [ ] https://artofproblemsolving.com/articles/discrete-math
-- [ ] https://d.rip/thecurrent/posts/RHJvcFBvc3QtMTU4OA==
+- [x] https://d.rip/thecurrent/posts/RHJvcFBvc3QtMTU4OA==
 - [x] https://software-carpentry.org/blog/2015/06/why-we-cant-have-nice-things.html
 
 ## 24
 
-- [ ] http://www.usrsb.in/learning-deep-learning.html
-- [ ] https://ml4a.github.io/ml4a/how_neural_networks_are_trained/
-- [ ] https://blog.insightdatascience.com/how-to-solve-90-of-nlp-problems-a-step-by-step-guide-fda605278e4e
 - [ ] https://blog.twitter.com/engineering/en_us/topics/infrastructure/2018/Smart-Auto-Cropping-of-Images.html
-- [x] https://www.kaggle.com/rtatman/character-encodings-tips-tricks
-- [x] https://docs.google.com/presentation/d/17xwPZrnGo5xGUXf_HkxFUTAE2SPisHQd7LcRWyYCL6I/
 - [ ] http://andrewgelman.com/2018/01/24/bayes-statistics-reproducibility-talk-rutgers-430pm-mon-29-jan-2018/
 - [x] http://www.ursulakleguin.com/Note-Technology.html
 - [ ] https://lukeoakdenrayner.wordpress.com/2018/01/24/chexnet-an-in-depth-review/
 - [ ] http://www.mit.edu/~rakhlin/papers/myths.pdf
-- [ ] https://brohrer.github.io/how_to_interview.html
 - [x] https://register.gotowebinar.com/register/7485297428851847937
-- [ ] http://www.mit.edu/~rakhlin/papers/myths.pdf
 - [x] https://thepatrologist.com/2018/01/25/digital-nyssa-project-from-ocr-to-plain-text/
 
 ## 25
 
 - [x] https://rare-technologies.com/implementing-poincare-embeddings/
 - [ ] http://www.marekrei.com/blog/paper-summaries/
-- [ ] http://nbviewer.jupyter.org/github/vlad17/np-learn/blob/master/presentation.ipynb
-- [ ] http://www.offconvex.org/2017/12/08/generalization1/
-- [ ] https://medium.com/@TalPerry/convolutional-methods-for-text-d5260fd5675f
-- [x] https://www.oxfordinsights.com/insights/2018/1/23/aistrategies
 - [ ] https://becominghuman.ai/creating-intricate-art-with-neural-style-transfer-e5fee5f89481
 - [ ] https://tools.wmflabs.org/citationhunt/en?id=3dbbd8d8&cat=all
 - [x] https://www.numworks.com/blog/fuzzing-a-calculator/
-- [x] https://hackernoon.com/a-brief-tour-of-python-3-7-data-classes-22ee5e046517
 - [x] http://www.e-flux.com/journal/77/76322/the-incomputable-and-instrumental-possibility/
 - [x] http://onlineopen.org/capital-thinks-too
-- [ ] https://medium.com/@ageitgey/learn-how-to-use-static-type-checking-in-python-3-6-in-10-minutes-12c86d72677b
-- [ ] https://pydantic-docs.helpmanual.io/
-- [ ] https://www.deconstructconf.com/blog/how-to-prepare-a-talk
-- [ ] https://aws.amazon.com/blogs/machine-learning/dive-deep-into-aws-deeplens-lambda-functions-and-the-new-model-optimizer/
 - [ ] https://www.nextplatform.com/2018/01/25/time-time-series-databases/
-- [ ] http://forums.fast.ai/t/how-do-we-use-our-model-against-a-specific-image/7661/96?u=jeremy
 - [x] https://www.cia.gov/library/center-for-the-study-of-intelligence/csi-publications/csi-studies/studies/vol49no3/html_files/Wik_and_%20Blog_7.htm
 - [x] https://thesocietypages.org/cyborgology/2018/01/25/fintech-aadhaar-and-identity-in-india/
-- [x] https://thesocietypages.org/cyborgology/2018/01/24/losing-access/
-- [ ] https://opensource.com/article/17/12/tensorflow-image-classification-part-1
-- [ ] https://opensource.com/article/17/12/how-to-tensorboard
 - [ ] http://www.argmin.net/2018/01/25/optics/
 
 ## 26
 
-- [x] https://www.gov.uk/government/publications/digital-charter
-- [x] https://www.gov.uk/government/speeches/reimagining-policy-making-for-4ir-closing-speech
-- [ ] https://docs.google.com/spreadsheets/d/1DnfJPZDhrDEB2LTDsqrI4UF-iFtps0LhjjYPBoXJQAc/
 - [x] https://design.google/library/ux-ai/
 - [ ] http://www.inference.vc/generalization-and-the-fisher-rao-norm-2/
 - [ ] https://diego.codes/post/som-tsp/
 - [ ] https://medium.com/seldon-open-source-machine-learning/introducing-seldon-core-machine-learning-deployment-for-kubernetes-e10e94c19fd8
-- [ ] http://www.learnopencv.com/deep-learning-using-keras-the-basics/
 - [x] http://www.paperplanes.de/2017/3/24/productivity-workflows-for-managers.html
 - [ ] https://asrp.github.io/blog/gui_toolkit
 - [ ] https://zachholman.com/posts/slide-design-for-developers/
 - [ ] https://mirage.io/blog/introducing-irmin
 - [ ] http://gazagnaire.org/pub/2018.01.JFLA-MirageOS.pdf
-- [ ] http://kaylinwalker.com/tidy-text-beer/
-- [ ] https://blog.acolyer.org/2018/01/26/a-practitioners-guide-to-reading-programming-languages-papers/
-- [ ] https://medium.com/deep-learning-turkey/google-colab-free-gpu-tutorial-e113627b9f5d
 - [ ] https://en.wikipedia.org/wiki/Arthur_Samuel
-- [ ] https://www.inferentialthinking.com/chapters/07/visualization.html
-- [ ] https://blog.mozilla.org/addons/2018/01/26/extensions-firefox-59/
 - [ ] https://plus.google.com/u/0/113086553300459368002/posts/S8dqEAXQ1is
-- [ ] http://www.gregegan.net/SCIENCE/Ellipse/Ellipse.html
 - [ ] http://somethingcurated.com/2018/01/24/new-yorks-new-editorial-establishment/
-- [ ] https://developers.googleblog.com/2018/01/announcing-tensorflow-15.html
-- [ ] https://aws.amazon.com/blogs/machine-learning/deploy-a-web-ui-for-your-chatbot/
 - [ ] http://michaeltoth.me/sentiment-analysis-of-warren-buffetts-letters-to-shareholders.html
 - [ ] http://web.expasy.org/spotlight/back_issues/199/
 
 ## 27
 
 - [ ] https://kkulma.github.io/2018-01-26-Trump-VS-Clinton-Interpretable-Text-Classifier/
-- [ ] https://medium.com/center-for-data-science/demystifying-deep-learning-f954de6432ef
-- [ ] http://matthewrocklin.com/blog/work/2018/01/27/write-dumb-code
-- [ ] https://towardsdatascience.com/various-implementations-of-collaborative-filtering-100385c6dfe0
-- [ ] https://ntguardian.wordpress.com/2018/01/26/r-function-simulating-gaussian-processes/
+- [x] https://medium.com/center-for-data-science/demystifying-deep-learning-f954de6432ef
+- [x] http://matthewrocklin.com/blog/work/2018/01/27/write-dumb-code
 - [ ] https://techandmortals.wordpress.com/2018/01/27/kaggle-learn-review-there-is-a-deep-learning-track-and-it-is-worth-your-time/
 - [ ] https://medium.com/@datamonsters/artificial-neural-networks-for-natural-language-processing-part-1-64ca9ebfa3b2
-- [ ] http://rohanvarma.me/Word2Vec/
-- [ ] https://ermongroup.github.io/blog/rademacher/
-- [ ] https://hackernoon.com/8-deep-learning-best-practices-i-learned-about-in-2017-700f32409512
-- [ ] https://nemethgergely.com/puppeteer-browser-automation/
-- [ ] https://glyph.twistedmatrix.com/2016/08/attrs.html
 
 ## 28
 
-- [ ] https://jhubiostatistics.shinyapps.io/cast_spells/
-- [ ] https://blogs.msdn.microsoft.com/yizhang/2018/01/27/calling-c-functions-from-python-part-2-writing-cpython-extensions-using-pythonc-api/
 - [ ] http://www1.icsi.berkeley.edu/~barath/papers/feudalism-hotnets17.pdf
 - [ ] https://rinzewind.org/blog-en/2018/replicating-the-new-york-times-bot-twitter-analysis-with-r-and-python.html
 - [ ] https://medium.com/@Laurae2/getting-the-most-of-xgboost-and-lightgbm-speed-compiler-cpu-pinning-374c38d82b86
 - [ ] http://approximatelycorrect.com/2018/01/29/heuristics-technical-scientific-writing-machine-learning-perspective/
 - [ ] https://www.datasciencecentral.com/profiles/blogs/inside-the-balck-box-2
-- [ ] https://www.kdnuggets.com/2017/03/working-numpy-matrices.html
 - [ ] https://medium.com/@mtrajan/naval-is-a-honeypot-for-first-principle-thinkers-186db49cb4c3
 - [ ] http://lithub.com/how-academics-survive-the-writing-grind-some-anecdotal-advice/
-- [ ] https://entitleblog.org/2017/03/09/the-boomerang-of-green-gentrification-an-interview-with-isabelle-anguelovski/
 
 ## 29
 
 - [ ] https://www.hpcwire.com/2018/01/29/idc-view-inspur-leading-ai-infrastructure-development/
-- [ ] https://insights.dice.com/2017/08/07/7-top-python-gui-frameworks-for-2017-2
-- [ ] https://pyforms.readthedocs.io/en/v2.0/getting-started/the-basic/
-- [ ] https://docs.python.org/3/library/pathlib.html
 - [ ] https://bl.ocks.org/aubergene/78f9d5e5173373404d87b5eb010ddccc
 - [ ] https://deepmind.com/blog/learning-explanatory-rules-noisy-data/
-- [ ] http://introtodeeplearning.com/#schedule
 - [ ] https://www.slideshare.net/mobile/lbiewald/deep-learning-in-the-real-world
-- [ ] https://blog.keras.io/building-a-simple-keras-deep-learning-rest-api.html
 - [ ] http://maazinansari.com/posts/despacito-1/
-- [ ] http://veekaybee.github.io/2018/01/28/working-with-aws/
 - [ ] http://fomoro.com/tools/receptive-fields/#3,1,1,VALID;3,1,1,VALID;3,1,1,VALID
 - [ ] http://newsletter.ruder.io/issues/nlp-news-poincare-embeddings-trolling-trolls-a2c-comic-general-ai-challenge-heuristics-for-writing-year-of-pytorch-blazingtext-maskgan-moments-in-time-92072
-- [ ] https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/
 - [ ] https://blog.acolyer.org/2018/01/29/the-paradigms-of-programming/
-- [ ] https://hackernoon.com/launch-a-gpu-backed-google-compute-engine-instance-and-setup-tensorflow-keras-and-jupyter-902369ed5272
-- [ ] https://medium.com/@josecamachocollados/on-the-contribution-of-neural-networks-and-word-embeddings-in-natural-language-processing-c8bb1b85c61c
-- [ ] https://www.datasciencecentral.com/profiles/blogs/learning-binary-classification-by-simulations
 - [ ] https://www.linkedin.com/pulse/what-main-difference-between-word2vec-fasttext-federico-cesconi/
 - [ ] http://ndres.me/kaggle-past-solutions/
-- [ ] http://www.fast.ai/2018/01/26/v2-launch/
-- [ ] http://course.fast.ai/
-- [ ] https://lukeoakdenrayner.wordpress.com/2018/01/07/the-philosophical-argument-for-using-roc-curves/
 - [ ] https://medium.com/berkman-klein-center/optimization-over-explanation-41ecb135763d
-- [ ] http://mkremins.github.io/blog/learning-machine-learning/
+- [x] http://mkremins.github.io/blog/learning-machine-learning/
 - [ ] http://polaris.gseis.ucla.edu/pagre/critical.html
-- [ ] https://drive.google.com/file/d/1h8csVOpOaszq89XQtetpEOnVegKy03KN/view
 - [ ] https://algorithmicfairness.wordpress.com/2018/01/05/models-need-doubt-the-problematic-modeling-behind-predictive-policing/
-- [ ] https://www.kdnuggets.com/2017/12/tensorflow-short-term-stocks-prediction.html
 
 ## 30
 
 - [ ] https://factordaily.com/machine-learning-alan-edelman-interview/
 - [ ] https://openreview.net/group?id=ICLR.cc/2018/Conference
 - [ ] https://adactio.com/journal/13364
-- [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
-- [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
 - [ ] https://alexgkendall.com/computer_vision/Reprojection_losses_geometry_computer_vision/
