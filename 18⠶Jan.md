@@ -360,3 +360,4 @@
 - [ ] https://thenextweb.com/artificial-intelligence/2018/01/30/programmers-use-tensorflow-ai-to-turn-any-webcam-into-microsoft-kinect/
 - [ ] https://github.com/tensorflow/minigo
 - [ ] https://theguardian.com/uk-news/2018/jan/30/uk-mass-digital-surveillance-regime-ruled-unlawful-appeal-ruling-snoopers-charter
+- [ ] http://tech.newstatesman.com/guest-opinion/planetary-labour-market
