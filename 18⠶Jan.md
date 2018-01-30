@@ -361,3 +361,4 @@
 - [ ] https://github.com/tensorflow/minigo
 - [ ] https://theguardian.com/uk-news/2018/jan/30/uk-mass-digital-surveillance-regime-ruled-unlawful-appeal-ruling-snoopers-charter
 - [x] http://tech.newstatesman.com/guest-opinion/planetary-labour-market
+- [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
