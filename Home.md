@@ -15,3 +15,4 @@
 - [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
 - [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
 - [`edu`](https://github.com/qu-reeds/edu-log/wiki/) (Educational material)
+- [`pol`](https://github.com/qu-reeds/pol-log/wiki/) (Geopolitical data)
