@@ -1,4 +1,4 @@
-Welcome to the web-log wiki!
+`qu ⠶ reed ⠶ log ⠶ web`
 
 # Entries
 
