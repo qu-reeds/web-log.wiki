@@ -357,3 +357,4 @@
 - [ ] https://openreview.net/group?id=ICLR.cc/2018/Conference
 - [ ] https://adactio.com/journal/13364
 - [ ] https://www.cennydd.com/writing/a-techies-rough-guide-to-gdpr
+- [ ] https://thenextweb.com/artificial-intelligence/2018/01/30/programmers-use-tensorflow-ai-to-turn-any-webcam-into-microsoft-kinect/
