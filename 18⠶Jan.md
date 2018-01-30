@@ -350,3 +350,7 @@
 - [ ] https://algorithmicfairness.wordpress.com/2018/01/05/models-need-doubt-the-problematic-modeling-behind-predictive-policing/
 - [ ] https://www.kdnuggets.com/2017/12/tensorflow-short-term-stocks-prediction.html
 - [ ] https://github.com/jugander/twitter_createtime/blob/master/createtime.ipynb
+
+## 30
+
+- [ ] https://factordaily.com/machine-learning-alan-edelman-interview/
