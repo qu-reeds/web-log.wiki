@@ -348,3 +348,4 @@
 - [ ] http://polaris.gseis.ucla.edu/pagre/critical.html
 - [ ] https://drive.google.com/file/d/1h8csVOpOaszq89XQtetpEOnVegKy03KN/view
 - [ ] https://algorithmicfairness.wordpress.com/2018/01/05/models-need-doubt-the-problematic-modeling-behind-predictive-policing/
+- [ ] https://www.kdnuggets.com/2017/12/tensorflow-short-term-stocks-prediction.html
