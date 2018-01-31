@@ -98,3 +98,4 @@
 - [ ] https://medium.com/@the_jennitaur/how-to-do-nothing-57e100f59bbb
 - [ ] http://treycausey.com/data_science_interviews.html
 - [ ] https://sc18.supercomputing.org/watch-computing-pioneer-gordon-bells-entire-invited-talk-on-scs-youtube-channel/
+- [ ] https://voicesinai.com/episode/episode-29-a-conversation-with-hugo-larochelle/
