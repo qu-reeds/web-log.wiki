@@ -95,3 +95,4 @@
 ## 31
 
 - [ ] https://medium.com/@the_jennitaur/how-to-do-nothing-57e100f59bbb
+- [ ] http://treycausey.com/data_science_interviews.html
