@@ -91,3 +91,7 @@
 - [x] http://mkremins.github.io/blog/learning-machine-learning/
 - [ ] http://polaris.gseis.ucla.edu/pagre/critical.html
 - [ ] https://algorithmicfairness.wordpress.com/2018/01/05/models-need-doubt-the-problematic-modeling-behind-predictive-policing/
+
+## 31
+
+- [ ] https://medium.com/@the_jennitaur/how-to-do-nothing-57e100f59bbb
