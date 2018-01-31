@@ -91,6 +91,7 @@
 - [x] http://mkremins.github.io/blog/learning-machine-learning/
 - [ ] http://polaris.gseis.ucla.edu/pagre/critical.html
 - [ ] https://algorithmicfairness.wordpress.com/2018/01/05/models-need-doubt-the-problematic-modeling-behind-predictive-policing/
+- [ ] http://blog.tidelift.com/bit-rot-the-silent-killer
 
 ## 31
 
