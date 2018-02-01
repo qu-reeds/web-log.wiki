@@ -100,3 +100,4 @@
 - [ ] https://sc18.supercomputing.org/watch-computing-pioneer-gordon-bells-entire-invited-talk-on-scs-youtube-channel/
 - [ ] https://voicesinai.com/episode/episode-29-a-conversation-with-hugo-larochelle/
 - [ ] https://docs.google.com/presentation/d/1rIUbVFouy_R8JfTkawSqbmqlijMFkDlHWtlF0paULoQ/edit
+- [ ] https://peadarcoyle.wordpress.com/2017/01/15/ai-in-the-enterprise-the-problem/
