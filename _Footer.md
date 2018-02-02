@@ -1,4 +1,4 @@
-`qu` ⠶ `reed` ⠶ `log` ⠶ {<u>[`web`][web]</u>, [`bio`][bio] , [`ocu`][ocu] , [`inf`][inf] , [`lus`][lus] , [`src`][src] , [`doc`][doc] , [`vid`][vid] , [`edu`][edu] , [`pol`][pol] , [`jl`][jl]}
+`qu` ⠶ `reed` ⠶ `log` ⠶ {<u>[`web`][web]</u> , [`bio`][bio] , [`ocu`][ocu] , [`inf`][inf] , [`lus`][lus] , [`src`][src] , [`doc`][doc] , [`vid`][vid] , [`edu`][edu] , [`pol`][pol] , [`jl`][jl]}
 
 [web]: https://github.com/qu-reeds/web-log/wiki/ "Web links"
 [bio]: https://github.com/qu-reeds/bio-log/wiki/ "Bioscience"
