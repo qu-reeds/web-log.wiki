@@ -1,4 +1,4 @@
-`qu` ⠶ `reed` ⠶ `log` ⠶ {<u>[`web`][web]</u> , [`bio`][bio] , [`ocu`][ocu] , [`inf`][inf] , [`lus`][lus] , [`src`][src] , [`doc`][doc] , [`vid`][vid] , [`edu`][edu] , [`pol`][pol] , [`jl`][jl]}
+`qu` ⠶ `reed` ⠶ `log` ⠶ {<u>[`web`][web]</u> , [`bio`][bio] , [`ocu`][ocu] , [`inf`][inf] , [`lus`][lus] , [`src`][src] , [`doc`][doc] , [`vid`][vid] , [`edu`][edu] , [`pol`][pol] , [`jul`][jul]}
 
 [web]: https://github.com/qu-reeds/web-log/wiki/ "Web links"
 [bio]: https://github.com/qu-reeds/bio-log/wiki/ "Bioscience"
@@ -10,4 +10,4 @@
 [vid]: https://github.com/qu-reeds/vid-log/wiki/ "Videos"
 [edu]: https://github.com/qu-reeds/edu-log/wiki/ "Educational material"
 [pol]: https://github.com/qu-reeds/pol-log/wiki/ "Geopolitical data"
-[jl]: https://github.com/qu-reeds/jl-log/wiki/ "Julia-related"
+[jul]: https://github.com/qu-reeds/jul-log/wiki/ "Julia-related"
