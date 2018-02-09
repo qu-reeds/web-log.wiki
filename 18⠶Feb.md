@@ -10,3 +10,4 @@
 ## 8
 
 - [ ] http://www.e-flux.com/journal/49/60004/too-much-world-is-the-internet-dead/
+- [ ] http://www.e-flux.com/journal/84/152033/we-have-never-been-post-industrial/
