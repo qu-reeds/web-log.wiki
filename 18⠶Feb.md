@@ -6,3 +6,7 @@
 ## 3
 
 - [ ] https://www.epicpeople.org/theory-in-design-research/
+
+## 8
+
+- [ ] http://www.e-flux.com/journal/49/60004/too-much-world-is-the-internet-dead/
