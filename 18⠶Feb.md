@@ -11,3 +11,7 @@
 
 - [ ] http://www.e-flux.com/journal/49/60004/too-much-world-is-the-internet-dead/
 - [ ] http://www.e-flux.com/journal/84/152033/we-have-never-been-post-industrial/
+
+## 9
+
+- [ ] https://fractalontology.wordpress.com/2018/02/08/new-translation-of-francois-laruelles-homo-ex-machina-1980/
