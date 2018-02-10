@@ -15,3 +15,7 @@
 ## 9
 
 - [ ] https://fractalontology.wordpress.com/2018/02/08/new-translation-of-francois-laruelles-homo-ex-machina-1980/
+
+## 10
+
+- [ ] https://vastabrupt.com/2018/02/08/gastrulation-of-geist/
