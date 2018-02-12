@@ -26,4 +26,4 @@
 
 ## 12
 
-- [ ] https://www.mcsweeneys.net/articles/my-fully-optimized-life-allows-me-ample-time-to-optimize-yours
+- [x] https://www.mcsweeneys.net/articles/my-fully-optimized-life-allows-me-ample-time-to-optimize-yours
