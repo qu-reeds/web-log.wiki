@@ -23,3 +23,7 @@
 ## 11
 
 - [ ] http://avant.org/artifact/stephen-willats/
+
+## 12
+
+- [ ] https://www.mcsweeneys.net/articles/my-fully-optimized-life-allows-me-ample-time-to-optimize-yours
