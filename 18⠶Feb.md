@@ -27,3 +27,7 @@
 ## 12
 
 - [x] https://www.mcsweeneys.net/articles/my-fully-optimized-life-allows-me-ample-time-to-optimize-yours
+
+## 15
+
+- [ ] https://www.scottaaronson.com/blog/?p=3645
