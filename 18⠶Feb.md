@@ -31,3 +31,9 @@
 ## 15
 
 - [ ] https://www.scottaaronson.com/blog/?p=3645
+
+## 20
+
+- [ ] http://www.patrickmccray.com/2016/08/30/the-engineer-as-work-of-art/
+- [ ] http://www.patrickmccray.com/2016/09/07/god-help-american-science-engineering-theatre-and-spectacle/
+- [ ] http://www.patrickmccray.com/2016/09/02/engineering-a-body-electric/
