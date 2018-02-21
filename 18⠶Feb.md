@@ -31,9 +31,18 @@
 ## 15
 
 - [ ] https://www.scottaaronson.com/blog/?p=3645
+- [ ] https://monoskop.org/Gilbert_Simondon#Literature
+- [ ] https://www.upress.umn.edu/book-division/books/on-the-mode-of-existence-of-technical-objects
+
+## 18
+
+- [x] http://www.gutenberg.org/files/59/59-h/59-h.htm
 
 ## 20
 
 - [ ] http://www.patrickmccray.com/2016/08/30/the-engineer-as-work-of-art/
 - [ ] http://www.patrickmccray.com/2016/09/07/god-help-american-science-engineering-theatre-and-spectacle/
 - [ ] http://www.patrickmccray.com/2016/09/02/engineering-a-body-electric/
+- [ ] http://www.asimovs.com/assets/1/6/ASFNovDec2017_TheDiscreteCharm_Egan.pdf
+  - [`tw`](https://twitter.com/gregeganSF/status/966157071765839873)
+- https://en.wikipedia.org/wiki/9_Evenings:_Theatre_and_Engineering
