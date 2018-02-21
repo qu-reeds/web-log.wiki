@@ -31,3 +31,7 @@
 ## 15
 
 - [ ] https://www.scottaaronson.com/blog/?p=3645
+
+## 20
+
+- [ ] https://www.uktech.news/news/investment-news/ai-startup-reinfer-gets-3-5m-to-develop-cognitive-automation-tech-20180219
