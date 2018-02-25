@@ -51,3 +51,4 @@
 ## 25
 
 - [ ] http://www.gutenberg.org/files/41538/41538-h/41538-h.htm
+- [ ] https://en.wikipedia.org/wiki/Thinking_processes_(theory_of_constraints)
