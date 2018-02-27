@@ -91,6 +91,9 @@
 - [ ] http://scikit-image.org/docs/dev/user_guide/numpy_images.html
 - [ ] https://github.com/BillVanderLugt/LSAT/
 - [ ] imageio.readthedocs.io/en/latest/userapi.html
+
+## 27
+
 - [ ] https://arxiv.org/abs/1511.04210
 - [ ] https://twitter.com/NalKalchbrenner/status/968128782149308417
 - [ ] https://twitter.com/Smerity/status/968258517864886272
