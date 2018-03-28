@@ -34,3 +34,6 @@
 - https://twitter.com/whi_rl/status/971384847624261634
 - https://twitter.com/ChrSzegedy/status/971218660919468032
 - https://arxiv.org/abs/1803.01271
+- https://twitter.com/thinkmariya/status/969995465386176513
+- https://tryolabs.com/blog/2018/03/01/guide-to-visual-question-answering-datasets-approaches-and-evaluation/
+- https://twitter.com/fchollet/status/970008910143901696
