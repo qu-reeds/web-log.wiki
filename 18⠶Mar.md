@@ -36,4 +36,269 @@
 - https://arxiv.org/abs/1803.01271
 - https://twitter.com/thinkmariya/status/969995465386176513
 - https://tryolabs.com/blog/2018/03/01/guide-to-visual-question-answering-datasets-approaches-and-evaluation/
-- https://twitter.com/fchollet/status/970008910143901696
+- https://twitter.com/fchollet/status/
+
+---
+
+- [Degraded Planet: UN report warns of irreversible, anthropogenic species die-off, with grave consequences for humanity - The Financial Express](http://www.financialexpress.com/opinion/degraded-planet-un-report-warns-of-irreversible-anthropogenic-species-die-off-with-grave-consequences-for-humanity/1113158/lite/?__twitter_impression=true)
+- [Pierre-Yves Oudeyer on Twitter: "The French #AI report by @MissionVillani in english (pdf) https://t.co/Ll3I7hkkyo @Miles_Brundage"](https://mobile.twitter.com/pyoudeyer/status/979078819498905601)
+- [The Machine Learning Reproducibility Crisis – Pete Warden's blog](https://petewarden.com/2018/03/19/the-machine-learning-reproducibility-crisis/amp/?__twitter_impression=true)
+- [Jennifer Doudna to advise CRISPR start-up Synthego - SynBioBeta](https://synbiobeta.com/jennifer-doudna-to-advise-crispr-start-up-synthego/)
+- [How To Enable Developer Options On Galaxy S7 And Galaxy S7 Edge - RecomHub](http://recomhub.com/blog/how-to-enable-developer-options-on-galaxy-s7-and-galaxy-s7-edge/)
+- [18⠶Mar · qu-reeds/web-log Wiki](https://github.com/qu-reeds/web-log/wiki/18%E2%A0%B6Mar)
+- [How can I export the list of open Chrome tabs? - Android Enthusiasts Stack Exchange](https://android.stackexchange.com/questions/56635/how-can-i-export-the-list-of-open-chrome-tabs)
+- [Get Started with Remote Debugging Android Devices  |  Tools for Web Developers  |  Google Developers](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/)
+- [How To Enable USB Debugging On Your Android Phone](https://www.groovypost.com/howto/mobile/how-to-enable-usb-debugging-android-phone/)
+- [Configure On-Device Developer Options | Android Studio](https://developer.android.com/studio/debug/dev-options.html)
+- [wikimark/README.md at master · amirouche/wikimark](https://github.com/amirouche/wikimark/blob/master/README.md)
+- https://mobile.twitter.com/jacobian/status/966459032998330368
+- https://mobile.twitter.com/KettingLab/status/966259334131970048
+- https://mobile.twitter.com/thebyrdlab/status/966411132301860864
+- [Why Self-Taught Artificial Intelligence Has Trouble With the Real World | Quanta Magazine](https://www.quantamagazine.org/why-self-taught-artificial-intelligence-has-trouble-with-the-real-world-20180221/)
+- [NLP Concepts with spaCy. Code examples released under CC0 https://creativecommons.org/choose/zero/, other text released under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/](https://gist.github.com/aparrish/f21f6abbf2367e8eb23438558207e1c3)
+- [DNA Data Storage Gets Random Access - IEEE Spectrum](https://spectrum.ieee.org/the-human-os/biomedical/devices/dna-data-storage-gets-random-access?utm_source=twitter&utm_campaign=ieeeorg&utm_medium=social)
+- [A Promenade of PyTorch – Peter Goldsborough](http://www.goldsborough.me/ml/ai/python/2018/02/04/20-17-20-a_promenade_of_pytorch/)
+- [CS 522: Seminar in AI in Healthcare](http://cs522.stanford.edu/notes/anshulkundaje.html)
+- [Researchers use CRISPR to detect HPV and Zika](https://www.engadget.com/2018/02/15/crispr-detect-hpv-and-zika/)
+- [python3_with_pleasure/README.md at master · arogozhnikov/python3_with_pleasure](https://github.com/arogozhnikov/python3_with_pleasure/blob/master/README.md)
+- [Cultural Matter: Harm van den Dorpel | www.li-ma.nl](https://www.li-ma.nl/site/article/cultural-matter-harm-van-den-dorpel)
+- [colinraffel.com : My Year at Brain](http://colinraffel.com/blog/my-year-at-brain.html#id21)
+- https://mobile.twitter.com/jesseengel/status/964758671052890114
+- [JupyterLab is Ready for Users – Jupyter Blog](https://blog.jupyter.org/jupyterlab-is-ready-for-users-5a6f039b8906)
+- [colinraffel.com : My Year at Brain](http://colinraffel.com/blog/my-year-at-brain.html)
+- [The Best Books on Philosophy of Information | Five Books](https://fivebooks.com/best-books/luciano-floridi-philosophy-information/)
+- https://mobile.twitter.com/net_science/status/966942188964728837
+- https://mobile.twitter.com/MelMitchell1/status/963814941248561153
+- https://mobile.twitter.com/MelMitchell1/status/962537151429685253
+- https://mobile.twitter.com/MelMitchell1/status/966891466483154946
+- [Neural Voice Cloning with a Few Samples - Baidu Research](http://research.baidu.com/neural-voice-cloning-samples/)
+- https://mobile.twitter.com/mbrendan1/status/966844389992513536
+- https://mobile.twitter.com/goodfellow_ian/status/966853052140470272
+- https://mobile.twitter.com/poolio/status/966906175420706817
+- https://mobile.twitter.com/Miles_Brundage/status/966850000234917888
+- [Edouard Grave on Twitter: "New fastText word vectors for 157 languages, trained on Wikipedia+Common Crawl: https://t.co/2KRbG9Oqs5. Corresponding paper: https://t.co/bUX30Koi0u. #nlproc #fasttext"](https://mobile.twitter.com/EXGRV/status/966775122119012353)
+- https://mobile.twitter.com/andrewgodwin/status/965679454457442304
+- https://mobile.twitter.com/introspection/status/966998054451769344
+- [Stephen Pimentel on Twitter: "Do Deep Learning Models Have Too Many Parameters? An Information Theory Viewpoint https://t.co/3lxnsBXP4D"](https://mobile.twitter.com/StephenPiment/status/967136927789953024)
+- [arxiv on Twitter: "xView: Objects in Context in Overhead Imagery. https://t.co/ejOJ4wm22p https://t.co/9ds1neaEVN"](https://mobile.twitter.com/arxiv_org/status/967314160383025152)
+- [Backprop and systolic arrays. – Yaroslav Bulatov – Medium](https://medium.com/@yaroslavvb/backprop-and-systolic-arrays-24e925d2050)
+- https://mobile.twitter.com/berendkapelle/status/964742136246816768
+- [Léonard Blier on Twitter: "I have just released my first preprint on arXiv ! "Do Deep Learning Models Have Too Many Parameters? An Information Theory Viewpoint" : https://t.co/8feIZSAyfE Joint work with Yann Ollivier."](https://mobile.twitter.com/leonardblier/status/966247023132446720)
+- [3 lines of code! Deciphering Fast.ai – Amrit Virdee – Medium](https://medium.com/@virdee73/3-lines-of-code-deciphering-fast-ai-658e79151af8)
+- [LSAT/README.md at master · BillVanderLugt/LSAT](https://github.com/BillVanderLugt/LSAT/blob/master/README.md)
+- [JWarmenhoven/ISLR-python: An Introduction to Statistical Learning (James, Witten, Hastie, Tibshirani, 2013): Python code](https://github.com/JWarmenhoven/ISLR-python)
+- [The cost of fairness in binary classification](http://proceedings.mlr.press/v81/menon18a.html)
+- [FAT* on Twitter: "#FAT2018 Now starting the Fair Classification session, with Best Technical Paper 'The cost of fairness in binary classification.' https://t.co/c76kLZQydh"](https://mobile.twitter.com/fatconference/status/967468240627732480)
+- [Nando de Freitas on Twitter: "There is a lot of speculation about machines becoming aware. In this new paper, we try to formalise one form of awareness and develop computational models to understand it well. https://t.co/HFMmaetsjt"](https://mobile.twitter.com/NandoDF/status/967519105040478208)
+- [ANSHUL KUNDAJE on Twitter: ""Adding dinucleotide features as sequence-to-shape predictors to our model, we can almost perfectly explain the shape parameters." Shape is not reqd. for TF binding prediction if ur predictor can learn from higher-order seq features ie. anything other than a PWM 1/ https://t.co/7g9Joplstm"](https://mobile.twitter.com/anshulkundaje/status/967515653505564673)
+- [Deep Learning, Structure and Innate Priors | Abigail See](http://www.abigailsee.com/2018/02/21/deep-learning-structure-and-innate-priors.html)
+- https://mobile.twitter.com/karpathy/status/967641232615731201
+- https://mobile.twitter.com/volkuleshov/status/967587477140652033
+- [Tweets by Jennifer Pahlka (@pahlkadot) – Twitter](https://mobile.twitter.com/pahlkadot)
+- [Finding possible class schedules | R-bloggers](https://www.r-bloggers.com/finding-possible-class-schedules-2/amp/?__twitter_impression=true)
+- [Tweets by Robert Bates (@arpieb) – Twitter](https://mobile.twitter.com/arpieb)
+- [Visualizing Deep Learning Models at Facebook](https://mlatgt.blog/2018/02/16/visualizing-deep-learning-models-at-facebook/amp/?__twitter_impression=true)
+- https://mobile.twitter.com/iandanforth/status/967957202223837184
+- https://mobile.twitter.com/kcimc/status/967963452189827072
+- https://mobile.twitter.com/hardmaru/status/967902687030226944
+- https://mobile.twitter.com/unterix/status/967812060879904769
+- https://mobile.twitter.com/mooopan/status/967972343602585600
+- https://mobile.twitter.com/Miles_Brundage/status/967937763688484864
+- [Miles Brundage on Twitter: ""Efficient Neural Audio Synthesis," @NalKalchbrenner et al., DeepMind/Brain: https://t.co/HyqIRaAu66 "high fidelity audio generation is now achievable on widely available low-power mobile CPUs""](https://mobile.twitter.com/Miles_Brundage/status/967940472458096640)
+- [Omics! Omics!: PromethION: Straining at the Starting Gate](http://omicsomics.blogspot.co.uk/2018/02/promethion-straining-at-starting-gate.html?m=1)
+- https://mobile.twitter.com/_inesmontani/status/968091408082063360
+- [Taking Human Performance Seriously » Adaptive Capacity Labs](http://www.adaptivecapacitylabs.com/blog/2017/12/19/taking-human-performance-seriously/amp/?__twitter_impression=true)
+- https://mobile.twitter.com/NicolasPapernot/status/968318084221231105
+- https://mobile.twitter.com/Miles_Brundage/status/968317383722065921
+- https://mobile.twitter.com/Miles_Brundage/status/968323383145521153
+- https://mobile.twitter.com/alexbrattmd/status/968270922867146752
+- [Dissociable Neural Networks Supporting Metacognition for Memory and Perception | Journal of Neuroscience](http://www.jneurosci.org/content/34/8/2765.full)
+- [innovation](https://www.brand-e.biz/innovation/2018/01/patientsare-about-to-start-swallowingmore-smart-pills)
+- [Digital health tracking: Preventive care or privacy invasion? - Harvard Health](https://www.health.harvard.edu/staying-healthy/digital-health-tracking-preventive-care-or-privacy-invasion)
+- [TensorFlow Dataset API exploration Part 1 | Machine Learning Explorations](http://mlexplore.org/2018/01/25/tensorflow-dataset-api-exploration-part-1/)
+- [CB Insights on the Trends Shaping Tech in 2018 - Small Business Labs](http://www.smallbizlabs.com/2018/01/cb-insights-on-the-trends-shaping-tech-in-2018.html)
+- [IASC: The Hedgehog Review - Volume 19, No. 3 (Fall 2017) - Bosses Rule -](http://iasc-culture.org/THR/THR_article_2017_Fall_Pasquale.php)
+- [From Whole Foods to Amazon, Invasive Technology Controlling Workers Is More Dystopian Than You Think](http://inthesetimes.com/working/entry/20934/whole-foods-amazon-ups-tracking-orwell-dystopia)
+- [Situated Knowledges](http://www.appstate.edu/~stanovskydj/situatedknowledges.html)
+- https://mobile.twitter.com/NKrasnogor/status/968166952546992128
+- [marbl/meryl: A genomic k-mer counter (and sequence utility) with nice features.](https://github.com/marbl/meryl)
+- [How afraid of human cloning should we be? | Philip Ball | Opinion | The Guardian](https://www.theguardian.com/commentisfree/2018/jan/25/afraid-cloning-humans-macaque-monkeys-reality)
+- [A Grand Unified Theory of Everything | The New Yorker](https://www.newyorker.com/tech/elements/a-grand-unified-theory-of-everything)
+- [Unexplored therapeutic opportunities in the human genome | Nature Reviews Drug Discovery](https://www.nature.com/articles/nrd.2018.14)
+- [101 NumPy Exercises for Data Analysis (Python) - Machine Learning Plus](https://www.machinelearningplus.com/101-numpy-exercises-python/)
+- [Conditional PixelCNNs | conditional-pixelcnn](https://jrbtaylor.github.io/conditional-pixelcnn/)
+- https://mobile.twitter.com/introspection/status/968827459327217665
+- [Devil’s Bargain | Grist](https://grist.org/article/geoengineering-climate-change-air-pollution-save-planet/)
+- [The Hypothesis continuous release process - Hypothesis](http://hypothesis.works/articles/continuous-releases/)
+- [NVIDIA Reveals Holodeck, Its Groundbreaking Project for Photorealistic, Collaborative VR](https://blogs.nvidia.com/blog/2017/05/10/holodeck/)
+- https://mobile.twitter.com/DeepMindAI/status/967081648650104832
+- [hexeract - Twitter Search](https://mobile.twitter.com/search?q=hexeract&src=typed_query)
+- [NVIDIA Reveals Holodeck, Its Groundbreaking Project for Photorealistic, Collaborative VR](https://blogs.nvidia.com/blog/2017/05/10/holodeck/)
+- [This Is Who You Are Up Against Transcript – Patrick O'Shaughnessy – Medium](https://medium.com/@patrick_oshag/this-is-who-you-are-up-against-transcript-8dd488896d80)
+- https://mobile.twitter.com/StatMLPapers/status/969025530715570176
+- https://mobile.twitter.com/helioRocha_/status/969024857362006018
+- https://mobile.twitter.com/helioRocha_/status/969024841549479936
+- https://mobile.twitter.com/helioRocha_/status/969024833823617024
+- https://mobile.twitter.com/Miles_Brundage/status/969025642623881216
+- https://mobile.twitter.com/PatrickOmid/status/968926097537732613
+- [Surya Ganguli on Twitter: "New #deeplearning paper: The Emergence of Spectral Universality in Deep Networks https://t.co/VtY9b2xfPt to appear at AISTATS 2018. Fun collab w/ Jeffery Pennington &amp; Sam Schoenholz @GoogleBrain ; provides analytic info about Jacobian spectra for deep networks w/ random init"](https://mobile.twitter.com/SuryaGanguli/status/968910018396344320)
+- https://mobile.twitter.com/alexandrecadrin/status/969312674340397056
+- [Scientists create artificial mouse ‘embryo’ from stem cells for first time | University of Cambridge](http://www.cam.ac.uk/research/news/scientists-create-artificial-mouse-embryo-from-stem-cells-for-first-time)
+- https://mobile.twitter.com/ankurhandos/status/969704900207800321
+- https://mobile.twitter.com/DavidBeniaguev/status/969701066471346176
+- https://mobile.twitter.com/AlexGDimakis/status/969617041274605568
+- [An Introduction to Logical Entropy and the Relation to Shannon Entropy by David Ellerman :: SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2344947)
+- [Solving the AI Race](https://www.general-ai-challenge.org/ai-race)
+- [Learn with Google AI: Making ML education available to everyone](https://www.blog.google/topics/machine-learning/learn-google-ai-making-ml-education-available-everyone/amp/)
+- [norvig/pytudes: Python programs to practice or demonstrate skills.](https://github.com/norvig/pytudes)
+- https://mobile.twitter.com/gspandana/status/969729480645201920
+- https://mobile.twitter.com/SashaVNovikov/status/969772632152334342
+- [Sanjeev Arora on Twitter: "My new paper (joint with Nadav Cohen and Elad Hazan) on the benefits of overparametrization is up https://t.co/QKLu6HyyeL. I recommend Nadav's nice blog post as a starting point: https://t.co/hZqS1BdKDj"](https://mobile.twitter.com/prfsanjeevarora/status/969663589375184896)
+- [Measuring The Health of Our Public Conversations — Cortico](https://www.cortico.ai/blog/2018/2/29/public-sphere-health-indicators)
+- [Gene Regulation on Twitter: "The transcriptionally permissive chromatin state of embryonic stem cells is acutely tuned to translational output https://t.co/o6C3dGr1uX ATAC-seq --&gt; reducing translation rewires open chromatin within 3 hours https://t.co/THsujQzgNw"](https://mobile.twitter.com/Gene_Regulation/status/969297341915238401)
+- [szarnyasg/awesome-cypher: A curated list of open(Cypher) resources.](https://github.com/szarnyasg/awesome-cypher/)
+- [Comparing production-grade NLP libraries: Accuracy, performance, and scalability - O'Reilly Media](https://www.oreilly.com/ideas/comparing-production-grade-nlp-libraries-accuracy-performance-and-scalability)
+- [kennethreitz/twitter-scraper: Scrape the Twitter Frontend API without authentication.](https://github.com/kennethreitz/twitter-scraper)
+- [OpenGene/fastp: A FASTQ preprocessor with full features (QC/adapters/trimming/filtering/splitting...)](https://github.com/OpenGene/fastp)
+- [Waiting for Steven Pinker’s Enlightenment | The Nation](https://www.thenation.com/article/waiting-for-steven-pinkers-enlightenment/)
+- [Lambda Days - Heather Miller - We're Building On Hollowed Foundations (...) - YouTube](https://m.youtube.com/watch?v=3tM55pGuZzo)
+- [RA Tickets: Sc&p: Schwefelgelb + Broken English Club at Bloc (Autumn Street), London](https://www.residentadvisor.net/events/1057288)
+- [Gene Regulation on Twitter: "Nascent DNA methylome mapping reveals inheritance of hemimethylation at CTCF/cohesin sites https://t.co/zWm38vc3Ku A small fraction of CpGs stably hemimethylated and inherited https://t.co/Wba7bQ8s4G"](https://mobile.twitter.com/Gene_Regulation/status/971864513199865858)
+- [Bioengineering Department announces new major, Biomedical Computation | School of Engineering](https://engineering.stanford.edu/news/bioengineering-department-announces-new-major-biomedical-computation)
+- [PLUMED on Twitter: "Decision functions from supervised machine learning algorithms as CVs for accelerating molecular simulations #plumed https://t.co/7fjkKEonSP"](https://mobile.twitter.com/plumed_org/status/972021683581308928)
+- [twitter.com/googleresearch/status/973272846079111169 - Twitter Search](https://mobile.twitter.com/googleresearch/status/973272846079111169)
+- https://mobile.twitter.com/WikiResearch/status/973386109244747776
+- https://mobile.twitter.com/MattGolub_Neuro/status/973269785449385984
+- [[1803.04337] Replication study: Development and validation of deep learning algorithm for detection of diabetic retinopathy in retinal fundus photographs](https://arxiv.org/abs/1803.04337)
+- https://mobile.twitter.com/Miles_Brundage/status/973382106385670144
+- https://mobile.twitter.com/KirkDBorne/status/972716712427687936
+- https://mobile.twitter.com/gcosma1/status/972730138214445058
+- https://mobile.twitter.com/gcosma1/status/972718377444827137
+- https://mobile.twitter.com/SmithaMilli/status/973349366923587584
+- https://mobile.twitter.com/alxndrkalinin/status/973325788366999553
+- [Sanjeev Arora on Twitter: "Encoder-decoder GANs architectures still don't fix the theoretical problems in GANs framework such as mode collapse. Encoders may produce nonsense codes and the discriminator is none the wiser. Blog post https://t.co/oQBxIaVEri and ICLR'18 paper https://t.co/64nmaNsef3"](https://mobile.twitter.com/prfsanjeevarora/status/973213433284976641)
+- [Pixel-Level Land Cover Classification Using the Geo AI Data Science Virtual Machine and Batch AI | Machine Learning Blog](https://blogs.technet.microsoft.com/machinelearning/2018/03/12/pixel-level-land-cover-classification-using-the-geo-ai-data-science-virtual-machine-and-batch-ai/)
+- [Azure/pixel_level_land_classification: Tutorial demonstrating how to create a semantic segmentation (pixel-level classification) model to predict land cover from aerial imagery. This model can be used to identify newly developed or flooded land. Uses ground-truth labels and processed NAIP imagery provided by the Chesapeake Conservancy.](https://github.com/Azure/pixel_level_land_classification)
+- [Function and Regulation of Phase-Separated Biological Condensates](https://pubs.acs.org/doi/abs/10.1021/acs.biochem.7b01228?journalCode=bichaw)
+- [Moritz Hardt on Twitter: ""Delayed Impact of Fair Machine Learning" tries to get at the often subtle delayed cost of imposing common fairness criteria. Now available https://t.co/KkdQPGol2G https://t.co/R6lDpZ2gTL"](https://mobile.twitter.com/mrtz/status/973579250111463424)
+- https://mobile.twitter.com/alxndrkalinin/status/973620919989161985
+- https://mobile.twitter.com/HrSaghir/status/973609789828812801
+- https://mobile.twitter.com/ericjang11/status/973622685942013952
+- https://mobile.twitter.com/benhamner/status/971816834126176256
+- https://mobile.twitter.com/sermakarevich/status/973477046356725761
+- [Maxwell's demon in the quantum Zeno regime](https://m.phys.org/news/2018-03-maxwell-demon-quantum-zeno-regime.html)
+- [[1610.07748] Balancing, Regression, Difference-In-Differences and Synthetic Control Methods: A Synthesis](https://arxiv.org/abs/1610.07748)
+- [Biohacking is on a Collision Course with Mainstream Medicine](https://medium.com/@ianchaydon/biohack-4291b143e8cd)
+- https://mobile.twitter.com/Miles_Brundage/status/973738747819970560
+- [Major strides in Europe: Coinbase is the First Crypto Exchange to Obtain a UK Bank Account](https://blog.coinbase.com/major-strides-in-europe-coinbase-is-the-first-crypto-exchange-to-obtain-a-uk-bank-account-144f0e8ed7ce)
+- [Coinbase gets a UK money licence and reportedly a bank account | Gulfnews.com](http://m.gulfnews.com/business/sectors/markets/coinbase-gets-a-uk-money-licence-and-reportedly-a-bank-account-1.2187918)
+- [Reddit - MachineLearning - [D] Are the hyper-realistic results of Tacotron-2 and Wavenet not reproducible?](https://amp.reddit.com/r/MachineLearning/comments/845uji/d_are_the_hyperrealistic_results_of_tacotron2_and/?__twitter_impression=true)
+- https://mobile.twitter.com/JeffDean/status/973949908175667200
+- [Berkeley AI Research on Twitter: "See how to automatically transfer font style with GANs on the BAIR Blog! Work by Samaneh Azadi https://t.co/12BdpbyhPC"](https://mobile.twitter.com/berkeley_ai/status/973605831622107136)
+- [Release TensorFlow 1.7.0-rc0 · tensorflow/tensorflow](https://github.com/tensorflow/tensorflow/releases/tag/v1.7.0-rc0)
+- [Vijay Pande on Twitter: "Two @PandeLab papers out today, and a summary write up "AI for Drug Discovery in Two Stories” by Evan Feinberg @enfeinberg https://t.co/McRCLFRLuD"](https://mobile.twitter.com/vijaypande/status/974065372205694976)
+- https://mobile.twitter.com/mbrendan1/status/974124227560386560
+- [http://research.googleblog.com/2018/03/semantic-image-segmentation-with.html - Twitter Search](https://mobile.twitter.com/search?q=http%3A%2F%2Fresearch.googleblog.com%2F2018%2F03%2Fsemantic-image-segmentation-with.html&f=live)
+- [Research Blog: Semantic Image Segmentation with DeepLab in Tensorflow](https://research.googleblog.com/2018/03/semantic-image-segmentation-with.html?m=1)
+- [Christian Szegedy on Twitter: "Interesting work on sample efficient super-resolution. https://t.co/QqmVrWL56F"](https://mobile.twitter.com/ChrSzegedy/status/974051144279375872)
+- [Research Blog: Using Evolutionary AutoML to Discover Neural Network Architectures](https://research.googleblog.com/2018/03/using-evolutionary-automl-to-discover.html?m=1)
+- [Application of chromosomal gene insertion into Escherichia coli for expression of recombinant proteins](https://www.sciencedirect.com/science/article/pii/S1389172317312094)
+- [Scientific Twitter](http://generegulation.info/index.php/open-science/scientific-twitter)
+- [Predicting three-dimensional genome organization with chromatin states | bioRxiv](https://www.biorxiv.org/content/early/2018/03/14/282095)
+- [EU wants to require platforms to filter uploaded content (including code) | The GitHub Blog](https://blog.github.com/2018-03-14-eu-proposal-upload-filters-code/)
+- [Gene Regulation on Twitter: "Predicting three-dimensional genome organization with chromatin states https://t.co/BRq1l7KpSF https://t.co/HLTmjber5f"](https://mobile.twitter.com/Gene_Regulation/status/974085865306718209)
+- [Tweets by Radoslav Aleksandrov (@radaleksandrov) – Twitter](https://mobile.twitter.com/radaleksandrov)
+- [Christian Szegedy on Twitter: "What SELUs promised, but did not keep: bipolar ELU activations seem to be promising even for conv-nets: https://t.co/6KrMiL8Buu"](https://mobile.twitter.com/ChrSzegedy/status/974404578878791680)
+- [When coding style survives compilation: de-anonymizing programmers from executable binaries – the morning paper](https://blog.acolyer.org/2018/03/16/when-coding-style-survives-compilation-de-anonymizing-programmers-from-executable-binaries/amp/?__twitter_impression=true)
+- https://mobile.twitter.com/jrbtaylor/status/974721805683486720
+- https://mobile.twitter.com/googleresearch/status/974698035715256320
+- [Keisuke Sakaguchi on Twitter: "[1803.03324] Learning Deep Generative Models of Graphs https://t.co/PJQYDUWKGL"](https://mobile.twitter.com/KeisukeS_/status/975036883809046528)
+- [Mark J. Nelson on Twitter: "post arguing that a lot of the confusion in object-oriented programming stems from trying to model three distinct types of inheritance (ontological, ADT, and code reuse) through a single mechanism https://t.co/miUpxFUjBT"](https://mobile.twitter.com/mjntendency/status/975023277281333249)
+- [Why inheritance never made any sense | Structure and Interpretation of Computer Programmers](https://www.sicpers.info/2018/03/why-inheritance-never-made-any-sense/)
+- https://mobile.twitter.com/KeisukeS_/status/975036883809046528
+- [The Intersection of Commercial and Military Applications of Artificial Intelligence in the U.S. | Center for a New American Security](https://www.cnas.org/publications/podcast/a-discussion-on-the-intersection-of-commercial-and-military-applications-of-artificial-intelligence-in-the-united-states)
+- [Bus Lane Blocked, He Trained His Computer to Catch Scofflaws - The New York Times](https://mobile.nytimes.com/2018/03/15/nyregion/bike-lane-blocked-new-york.html)
+- [Introducing our 2018 Data Fellowship – deltanalytics](https://blog.deltanalytics.org/introducing-our-2018-data-fellowship-2e7dd1f0b3ee)
+- [What is wrong with VAEs?](http://akosiorek.github.io/ml/2018/03/14/what_is_wrong_with_vaes.html)
+- https://mobile.twitter.com/ChrSzegedy/status/975174893514891264
+- https://mobile.twitter.com/Kevin_Binz/status/975158717728505856
+- https://mobile.twitter.com/rasbt/status/975137580512661506
+- [Baidu Apollo Releases Massive Self-driving Dataset; Teams Up With Berkeley DeepDrive](https://medium.com/@Synced/baidu-apollo-releases-massive-self-driving-dataset-teams-up-with-berkeley-deepdrive-5e785ab4053b)
+- https://mobile.twitter.com/kastnerkyle/status/975125409628082177
+- [Medical Xpress: Researchers discover structure of protein associated with inflammation, Parkinson's](https://m.medicalxpress.com/news/2018-03-protein-inflammation-parkinson.html)
+- [Medical Xpress on Twitter: "Researchers discover #structure of #protein associated with inflammation, Parkinson's @NatureComms https://t.co/gJFKCgLaTL"](https://mobile.twitter.com/medical_xpress/status/973317672355225604)
+- [The structure of iPLA 2 β reveals dimeric active sites and suggests mechanisms of regulation and localization | Nature Communications](https://www.nature.com/articles/s41467-018-03193-0)
+- [[1803.05985] EEG machine learning with Higuchi fractal dimension and Sample Entropy as features for successful detection of depression](https://arxiv.org/abs/1803.05985)
+- [Nick Loman on Twitter: "Why don't NASA and co just put up this gene expression study as a preprint rather than this rather unedifying science by press release?"](https://mobile.twitter.com/pathogenomenick/status/974694060995866624)
+- [As China abolishes two-term limit, a siege on digital free speech - Columbia Journalism Review](https://www.cjr.org/analysis/china-censorship.php)
+- [Federated Learning, a step closer towards confidential AI](https://hackernoon.com/federated-learning-a-step-closer-towards-confidential-ai-7ac4afa9b437)
+- https://mobile.twitter.com/Miles_Brundage/status/975595641526210561
+- [Channel 4 News on Twitter: "The full #CambridgeAnalyticaUncovered documentary - secret filming by @Channel4News reveals election tricks https://t.co/EW3uLuhzON"](https://mobile.twitter.com/Channel4News/status/975810661593812992)
+- [Carbon Brief on Twitter: "NEW - Expect tens of millions of internal climate migrants by 2050, says World Bank | @jloistf https://t.co/gSluNSw2Tq https://t.co/Og7WZVI8Lv"](https://mobile.twitter.com/CarbonBrief/status/975806969306058753)
+- [Everyone needs a data-management plan](https://www.nature.com/articles/d41586-018-03065-z)
+- [Our graduate pool is teeming with entrepreneurial talent | City A.M.](http://www.cityam.com/280495/our-graduate-pool-teeming-entrepreneurial-talent/amp?__twitter_impression=true)
+- [Starting afresh: How entrepreneurship is transforming the lives of resettled refugees - The Centre for Entrepreneurs](https://centreforentrepreneurs.org/cfe-research/starting-afresh-how-entrepreneurship-is-transforming-the-lives-of-resettled-refugees/)
+- [Michael Moritz - Wikipedia](https://en.m.wikipedia.org/wiki/Michael_Moritz)
+- [Kosta Mavroulakis (@KostaMavs) – Twitter](https://mobile.twitter.com/KostaMavs)
+- [HALP: High-Accuracy Low-Precision Training · Stanford DAWN](https://dawn.cs.stanford.edu/2018/03/09/low-precision/)
+- https://mobile.twitter.com/abitofalchemy/status/975920445055680512
+- [Oxford Nanopore announces £100 million ($140M) fundraising from global investors](https://nanoporetech.com/about-us/news/oxford-nanopore-announces-ps100-million-140m-fundraising-global-investors)
+- [Doctors hope for blindness cure after restoring patients' sight | Society | The Guardian](https://amp.theguardian.com/society/2018/mar/19/doctors-hope-for-blindness-cure-after-restoring-patients-sight?__twitter_impression=true)
+- [Medical Xpress: Stem cells treat macular degeneration](https://m.medicalxpress.com/news/2018-03-stem-cells-macular-degeneration.html)
+- [Phase 1 clinical study of an embryonic stem cell–derived retinal pigment epithelium patch in age-related macular degeneration | Nature Biotechnology](https://www.nature.com/articles/nbt.4114)
+- [@kingstongarrick on Twitter: "Porton Down - a personal recollection. In 2005 or 6, I visited PD with my then-MP, the much under-rated Patrick Hall (Lab), and with an ex-serviceman who was an unwitting guinea-pig in nerve-agent tests in 1953 (he was told they were trying to find a cure for the common cold) 1/n"](https://mobile.twitter.com/kingstongarrick/status/975513627020075009)
+- [www.nature.com/articles/nclimate3252 - Twitter Search](https://mobile.twitter.com/search?q=www.nature.com%2Farticles%2Fnclimate3252&src=typed_query)
+- [Managed retreat as a response to natural hazard risk | Nature Climate Change](https://www.nature.com/articles/nclimate3252.epdf?referrer_access_token=0VBs-sG_f1PMq3J1yO7cpdRgN0jAjWel9jnR3ZoTv0NR9sIiQ_y5A24Sv-iMGpK73SbNP8d2OHBJ2uDR1mR3Zh0qOjT6um0FIWpF0aF0vrfo59dAhddtZ9jLdn0xBAx6blWE7tOVingImvEYmX35uoMba2YvfqiOxzbPEel-GmeKhGay9MvzpmFU7GDRnI0pR7oYLWLhtXsUFQuxnO2NYiedvsk3V9hrG5lKzbc2mvh22GdEGDGeUPk7wOFXLrAcRR_WnoGHRF4ZcHM3De03lA%3D%3D&tracking_referrer=www.newyorker.com)
+- [The Struggle to Build a Massive ‘Biobank’ of Patient Data - The New York Times](https://mobile.nytimes.com/2018/03/19/health/nih-biobank-genes.html?referer=https://t.co/RG1rvS7gbU?amp=1)
+- [David Reich interview on Edge – Gene Expression](https://www.gnxp.com/WordPress/2016/02/23/david-reich-interview-on-edge/)
+- [Clive Cookson on Twitter: "Oxford Nanopore value reaches £1.5bn as it taps Asia-Pacific funding. New factory to be built near Oxford. Revenues from its DNA sequencers are tripling every year. https://t.co/1esuw7A6TT"](https://mobile.twitter.com/clivecookson/status/976027184178573312)
+- [SMEs react to Philip Hammond’s “positively Tigger-like” spring statement - Elite Business Magazine](http://elitebusinessmagazine.co.uk/analysis/item/smes-react-to-philip-hammond-s-positively-tigger-like-spring-statement?platform=hootsuite)
+- [Oxford Nanopore on Twitter: "Oxford @Nanopore raises £100M ($140M) from global investors GIC, CCBI, @Hostplus. More innovation, opening new high tech manufacturing facility, commercial expansion. https://t.co/cwydIoZjXq https://t.co/YrYTdcnPXc"](https://mobile.twitter.com/nanopore/status/975975562396217344)
+- [MichielStock/SelectedTopicsOptimization](https://github.com/MichielStock/SelectedTopicsOptimization/tree/master/Chapters/06.MinimumSpanningTrees)
+- [Cambridge Analytica CEO suspended – and that's not even the worst news for them today • The Register](https://www.theregister.co.uk/2018/03/21/cambridge_analytica_ceo_suspended/)
+- [Surrealist cinema - Wikipedia](https://en.m.wikipedia.org/wiki/Surrealist_cinema)
+- [Αarοn Chan on Twitter: "A record high percentage of fund managers think the global economy is late-cycle. #Sentiment https://t.co/cgO61nihdi"](https://mobile.twitter.com/macrodidact/status/976141544611893248)
+- [The New Military-Industrial Complex of Big Data Psy-Ops | by Tamsin Shaw | NYR Daily | The New York Review of Books](http://www.nybooks.com/daily/2018/03/21/the-digital-military-industrial-complex/)
+- [Slack picked a weird time to make it easier for bosses to download your private chats](https://amp.fastcompany.com/40547684/slack-picked-a-weird-time-to-make-it-easier-for-bosses-to-download-your-private-chats)
+- [Understanding 2D Dilated Convolution Operation with Examples in Numpy and Tensorflow with…](https://towardsdatascience.com/understanding-2d-dilated-convolution-operation-with-examples-in-numpy-and-tensorflow-with-d376b3972b25)
+- [[1803.07819] Some Theoretical Properties of GANs](https://arxiv.org/abs/1803.07819)
+- https://mobile.twitter.com/gerardbiau/status/976709005858033664
+- https://mobile.twitter.com/kastnerkyle/status/977031740664549376
+- https://mobile.twitter.com/gabrielpeyre/status/977079393444130821
+- [ML Reference | NLP with spaCy](http://mlreference.com/spacy)
+- https://mobile.twitter.com/jeremyphoward/status/977043985662447616
+- [Tweets by Stephen Metcalfe (@Metcalfe_SBET) – Twitter](https://mobile.twitter.com/Metcalfe_SBET)
+- https://mobile.twitter.com/MonaJalal_/status/977079907426684928
+- https://mobile.twitter.com/Smerity/status/977078416825438208
+- [ghp-import/README.md at master · davisp/ghp-import](https://github.com/davisp/ghp-import/blob/master/README.md)
+- [EMBL-EBI on Twitter: "Watch @Nick_Goldman and @BBCwestcott talk about the future of #DNA #datastorage via @BBCNews @sangerinstitute https://t.co/gBaijcWRSL"](https://mobile.twitter.com/emblebi/status/977124062353920000)
+- [DNA instead of a memory stick? - BBC News](http://www.bbc.co.uk/news/av/business-42517030/the-gene-editing-tech-that-uses-molecular-scissors)
+- [choderalab/cookiecutter-compchem: Python-centric Cookiecutter for Molecular Computational Chemistry Packages](https://github.com/choderalab/cookiecutter-compchem)
+- [Tweets by Carl Zimmer (@carlzimmer) – Twitter](https://mobile.twitter.com/carlzimmer)
+- [Chromatin features constrain structural variation across evolutionary timescales | bioRxiv](https://www.biorxiv.org/content/early/2018/03/19/285205)
+- [Phase Transitions in the Assembly and Function of Human miRISC: Cell](http://www.cell.com/cell/fulltext/S0092-8674(18)30228-9)
+- [embeddings_reproduction/readme.md at master · fhalab/embeddings_reproduction](https://github.com/fhalab/embeddings_reproduction/blob/master/readme.md)
+- [IBM Cloud Floats Power9 'Volta' Servers](https://www.hpcwire.com/2018/03/22/ibm-cloud-floats-first-power9-volta-servers/)
+- [IBM claims its machine learning library is 46x faster than TensorFlow • The Register](https://www.theregister.co.uk/2018/03/21/ibm_machine_learning_models_trained_fast/)
+- https://mobile.twitter.com/ml_review/status/977102677871079424
+- [Ian Goodfellow on Twitter: "GANs for designing DNA: https://t.co/CQewsUzX5x"](https://mobile.twitter.com/goodfellow_ian/status/977288227550720000)
+- [Backprop is not just the chain rule — Graduate Descent](http://timvieira.github.io/blog/post/2017/08/18/backprop-is-not-just-the-chain-rule/)
+- [Twitterㅤ](https://mobile.twitter.com/kaepora/status/977512502354497537/video/1)
+- [J. Ignacio Criado on Twitter: "Statement of the EU about artificial intelligence and robotics https://t.co/FGvjmK1Lmf"](https://mobile.twitter.com/jicriado/status/977618847242088450)
+- [European Commission - PRESS RELEASES - Press release - Artificial intelligence: Commission kicks off work on marrying cutting-edge technology and ethical standards](http://europa.eu/rapid/press-release_IP-18-1381_en.htm)
+- [correlated-lda/read.py at master · iceboal/correlated-lda](https://github.com/iceboal/correlated-lda/blob/master/clda/read.py)
+- https://mobile.twitter.com/Miles_Brundage/status/966489463944867840
+- [wdecoster/nanocomp](https://github.com/wdecoster/nanocomp?files=1)
+- [Exclusive: Telegram is holding a secretive second pre-ICO sale | The Verge](https://www.theverge.com/platform/amp/2018/2/21/17037606/telegram-open-network-app-ico-cryptocurrency-ton?__twitter_impression=true)
+- [Announcing a new way to read papers. – Semantic Scholar](https://blog.semanticscholar.org/announcing-a-new-way-to-read-papers-df0dec59d53b)
+- [Visualising CNN Models Using PyTorch* | Intel® Software](https://software.intel.com/en-us/articles/visualising-cnn-models-using-pytorch?sf182729173=1)
+- [Roger Grosse on Twitter: "Fully reversible extension of RevNets by Jörn Jacobsen and colleagues, plus a neat connection to Sweldens' lifting scheme for wavelets. https://t.co/FtGrneqkVY"](https://mobile.twitter.com/RogerGrosse/status/966321730506588160)
+- [Noel Sharkey on Twitter: "My report to the U.K. Lords select committee on AI is now on the Parliament site. It details how the U.K. MoD definition of Autonomous weapons is out of step with the international community of nations and how they can fix it. https://t.co/ntiFkoTyUm"](https://mobile.twitter.com/NoelSharkey/status/966301160654196736)
+- https://mobile.twitter.com/xtimv/status/966357912724570114
+- [Rediet Abebe on Twitter: "Simplicial Closure and Higher-order Link Prediction by @austinbenson, myself, Michael Schaub, Ali Jadbabaie, and Jon Kleinberg is up on the arXiv! See Austin's page for all the awesome datasets for this project and his other projects! https://t.co/tMt0O0kzFX @NetSciPhDs https://t.co/xXaDwLc7Sw"](https://mobile.twitter.com/red_abebe/status/966356083462811649)
+- [Exploring Deep Recurrent Models with Reinforcement Learning for Molecule Design | OpenReview](https://openreview.net/forum?id=Bk0xiI1Dz)
+- [Tensor products of vector spaces](https://www.johndcook.com/blog/2016/08/13/tensors-3-tensor-products/)
+- [The Tortuous Geometry of the Flat Torus | Science4All](http://www.science4all.org/article/flat-torus/)
+- [(17) The Extraordinary Theorems of John Nash - with Cédric Villani - YouTube](https://www.youtube.com/watch?v=iHKa8F-RsEM)
+
+---
