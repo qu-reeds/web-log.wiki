@@ -254,7 +254,6 @@
 - [Oxford Nanopore on Twitter: "Oxford @Nanopore raises £100M ($140M) from global investors GIC, CCBI, @Hostplus. More innovation, opening new high tech manufacturing facility, commercial expansion. https://t.co/cwydIoZjXq https://t.co/YrYTdcnPXc"](https://mobile.twitter.com/nanopore/status/975975562396217344)
 - [MichielStock/SelectedTopicsOptimization](https://github.com/MichielStock/SelectedTopicsOptimization/tree/master/Chapters/06.MinimumSpanningTrees)
 - [Cambridge Analytica CEO suspended – and that's not even the worst news for them today • The Register](https://www.theregister.co.uk/2018/03/21/cambridge_analytica_ceo_suspended/)
-- [Surrealist cinema - Wikipedia](https://en.m.wikipedia.org/wiki/Surrealist_cinema)
 - [Αarοn Chan on Twitter: "A record high percentage of fund managers think the global economy is late-cycle. #Sentiment https://t.co/cgO61nihdi"](https://mobile.twitter.com/macrodidact/status/976141544611893248)
 - [The New Military-Industrial Complex of Big Data Psy-Ops | by Tamsin Shaw | NYR Daily | The New York Review of Books](http://www.nybooks.com/daily/2018/03/21/the-digital-military-industrial-complex/)
 - [Slack picked a weird time to make it easier for bosses to download your private chats](https://amp.fastcompany.com/40547684/slack-picked-a-weird-time-to-make-it-easier-for-bosses-to-download-your-private-chats)
