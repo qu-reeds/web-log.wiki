@@ -320,3 +320,4 @@
 - [AdhereTech Smart Pill Bottle at DuckDuckGo](https://duckduckgo.com/?q=AdhereTech+Smart+Pill+Bottle&atb=v66-6_a&t=cros&ia=web)
 ---
 - https://vectorinstitute.ai/2018/03/29/mission-to-revolutionize-modern-day-chemistry-labs-leads-vectors-newest-faculty-member-to-canada/
+- http://www.nuffieldfoundation.org/news/nuffield-foundation-announces-new-%C2%A35-million-ada-lovelace-institute-examine-profound-ethical--0
