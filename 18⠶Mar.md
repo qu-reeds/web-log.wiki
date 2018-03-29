@@ -300,3 +300,11 @@
 - [(17) The Extraordinary Theorems of John Nash - with Cédric Villani - YouTube](https://www.youtube.com/watch?v=iHKa8F-RsEM)
 
 ---
+
+## 29
+
+- [Research Blog: Using Machine Learning to Discover Neural Network Optimizers](https://research.googleblog.com/2018/03/using-machine-learning-to-discover.html?m=1)
+- [seldon-core/r.md at master · SeldonIO/seldon-core](https://github.com/SeldonIO/seldon-core/blob/master/docs/wrappers/r.md)
+- [Bede Constantinides on Twitter: "Nice introduction to tensor decomposition by @steverab https://t.co/CfhFCx7Bbh"](https://mobile.twitter.com/beconstant/status/979297045034012672)
+- [numpy.meshgrid — NumPy v1.14 Manual](https://docs.scipy.org/doc/numpy/reference/generated/numpy.meshgrid.html)
+- [Miles Brundage on Twitter: "It's a sign of the importance of compute, and NVIDIA's savviness, that a bunch of people I know are at a GPU-oriented conference right now. Someone should write a paper about such things (*cough* read @timhwang's paper *cough* https://t.co/Lc3CX0QBDB)."](https://mobile.twitter.com/Miles_Brundage/status/979130092163973120)
