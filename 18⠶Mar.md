@@ -318,3 +318,4 @@
 - [How to Write the Perfect Article Pitch | FreelanceWriting](https://www.freelancewriting.com/query-letters/write-the-perfect-article-pitch/)
 - [Smart pill streams live gut video and location](https://www.electronicsweekly.com/news/research-news/smart-pill-streams-live-gut-video-location-2018-02/)
 - [AdhereTech Smart Pill Bottle at DuckDuckGo](https://duckduckgo.com/?q=AdhereTech+Smart+Pill+Bottle&atb=v66-6_a&t=cros&ia=web)
+- https://vectorinstitute.ai/2018/03/29/mission-to-revolutionize-modern-day-chemistry-labs-leads-vectors-newest-faculty-member-to-canada/
