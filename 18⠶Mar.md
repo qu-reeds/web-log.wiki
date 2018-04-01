@@ -323,3 +323,4 @@
 - http://www.nuffieldfoundation.org/news/nuffield-foundation-announces-new-%C2%A35-million-ada-lovelace-institute-examine-profound-ethical--0
 - www.sciencemag.org/news/2018/03/india-taps-biologist-new-science-adviser
 - https://www.usda.gov/media/press-releases/2018/03/28/secretary-perdue-issues-usda-statement-plant-breeding-innovation
+- https://medium.freecodecamp.org/colorize-b-w-photos-with-a-100-line-neural-network-53d9b4449f8d
