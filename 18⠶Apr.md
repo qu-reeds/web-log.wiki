@@ -11,3 +11,4 @@
 - [reticulate: R interface to Python | RStudio Blog](https://blog.rstudio.com/2018/03/26/reticulate-r-interface-to-python/)
 - [Adaptive nodes enrich nonlinear cooperative learning beyond traditional adaptation by links | Scientific Reports](https://www.nature.com/articles/s41598-018-23471-7)
 - [Tony ElHabr on Twitter: "Hey #rstats, I wrote about my exploration of sports teams colors: https://t.co/lEk85cyka7. Thanks to @BaumerBen for the #teamcolors package, @jokergoo for the #circlize package, Harvard Medical School for the #UpSetR package, and @drob for the #broom package."](https://mobile.twitter.com/TonyElHabr/status/980091391635349504)
+- https://mobile.twitter.com/Miles_Brundage/status/967940472458096640
