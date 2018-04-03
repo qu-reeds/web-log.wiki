@@ -40,3 +40,4 @@
 - https://chartbeat-labs.github.io/textacy/getting_started/quickstart.html#working-with-text
 - https://chartbeat-labs.github.io/textacy/api_reference.html#ref-api-reference
 - http://textacy.readthedocs.io/en/latest/
+- https://github.com/r-lib/withr
