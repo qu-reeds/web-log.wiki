@@ -12,3 +12,16 @@
 - [Adaptive nodes enrich nonlinear cooperative learning beyond traditional adaptation by links | Scientific Reports](https://www.nature.com/articles/s41598-018-23471-7)
 - [Tony ElHabr on Twitter: "Hey #rstats, I wrote about my exploration of sports teams colors: https://t.co/lEk85cyka7. Thanks to @BaumerBen for the #teamcolors package, @jokergoo for the #circlize package, Harvard Medical School for the #UpSetR package, and @drob for the #broom package."](https://mobile.twitter.com/TonyElHabr/status/980091391635349504)
 - https://mobile.twitter.com/Miles_Brundage/status/967940472458096640
+
+## 3
+
+- [« Il faut traiter l’impact catastrophique de la technologie sur notre attention »](https://m.usbeketrica.com/article/il-faut-traiter-l-impact-catastrophique-de-la-technologie-sur-notre-attention)
+- [« Fake news » : les pistes du texte de loi en préparation](http://mobile.lemonde.fr/actualite-medias/article/2018/03/07/fake-news-les-pistes-du-texte-de-loi-en-preparation_5266947_3236.html?xtref=https://news.google.com/)
+- [Loi anti-fake news cherche «auteur» - Libération](http://www.liberation.fr/politiques/2018/03/12/loi-anti-fake-news-cherche-auteur_1635631)
+- [Macron, sa loi sur les «fake news» et l’invention fantaisiste du «complotisme» | Mondialisation.ca](https://www.mondialisation.ca/macron-sa-loi-sur-les-fake-news-et-linvention-fantaisiste-du-complotisme/5623705)
+- [macron loi fake news – Google News](https://news.google.com/news/search/section/q/macron%20loi%20fake%20news)
+- [Machine Learning in Radiology: Applications Beyond Image Interpretation](http://www.jacr.org/article/S1546-1440(17)31287-5/abstract)
+- [Paris massacre of 1961 - Wikipedia](https://en.m.wikipedia.org/wiki/Paris_massacre_of_1961)
+- [Graham Neubig on Twitter: "Our new #NAACL2018 paper "Handling Homographs in Neural Machine Translation" examines multi-sense words in NMT: https://t.co/71sGDCPtbI Homographs are hard (even for Google :)). We propose an evaluation method, and ways to improve accuracy a little, still much work to be done! https://t.co/mEUHpcKZK0"](https://mobile.twitter.com/gneubig/status/980796387225952257)
+- [accelerated_dl_pytorch/tutorial_presentation.ipynb at master · wlouhichi/accelerated_dl_pytorch](https://github.com/wlouhichi/accelerated_dl_pytorch/blob/master/tutorial_presentation.ipynb)
+- [Antonio Regalado on Twitter: "8/The DNA sequence of human genes varies between people. If you measure a lot of people's DNA and then give them an IQ test, you can look for variations linked to the test result. Each variant has a teeny tiny effect. But you can add them up into a "score". A polygenic score."](https://mobile.twitter.com/antonioregalado/status/980851080560078849)
