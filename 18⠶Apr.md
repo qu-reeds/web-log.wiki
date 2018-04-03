@@ -31,3 +31,6 @@
 - https://twitter.com/StatMLPapers/status/980971260053159936
 - https://rud.is/books/21-recipes/
 - https://tankmagazine.com/issue-74/talks/shu-lea-cheang/
+- [Nanopore sequencing technology and tools for genome assembly: computational analysis of the current state, bottlenecks and future directions | Briefings in Bioinformatics | Oxford Academic](https://academic.oup.com/bib/advance-article-abstract/doi/10.1093/bib/bby017/4958758#.WsKCYwJotBw.twitter)
+- [Mapping the in vivo fitness landscape of lung adenocarcinoma tumor suppression in mice | Nature Genetics](https://www.nature.com/articles/s41588-018-0083-2.epdf?author_access_token=nATTrM-DqSS_2h0xogE32NRgN0jAjWel9jnR3ZoTv0N2G5h0OaFhVDQ8KlfTq2g4wBRrDMTZyD9f5p3pf44v1ix9CIeabE3X92-dwrtEEVGPYIQ0mqBq24_8C1RVaF-VkLCSfuIl06A6nO_Mv3qwwg%3D%3D)
+- [http://perspectivesinmedicine.cshlp.org/cgi/content/long/cshperspect.a031690v1](https://t.co/riNjnCQmio?amp=1)
