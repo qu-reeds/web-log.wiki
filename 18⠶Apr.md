@@ -41,3 +41,8 @@
 - https://chartbeat-labs.github.io/textacy/api_reference.html#ref-api-reference
 - http://textacy.readthedocs.io/en/latest/
 - https://github.com/r-lib/withr
+- https://github.com/niderhoff/nlp-datasets/blob/master/README.md
+- https://www.telegraph.co.uk/technology/2018/04/02/emmanuel-macron-compares-big-governed-google-facebook-oil-barons/
+- http://www.kyoolee.net/From_Modernism_to_Hypermodernism_and_Beyond_-_Interview_with_Paul_Virilio.pdf
+- http://www.ctheory.net/articles.aspx?id=133
+- http://www.ctheory.net/pi2a.asp
