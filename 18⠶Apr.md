@@ -24,7 +24,7 @@
 - [Paris massacre of 1961 - Wikipedia](https://en.m.wikipedia.org/wiki/Paris_massacre_of_1961)
 - [Graham Neubig on Twitter: "Our new #NAACL2018 paper "Handling Homographs in Neural Machine Translation" examines multi-sense words in NMT: https://t.co/71sGDCPtbI Homographs are hard (even for Google :)). We propose an evaluation method, and ways to improve accuracy a little, still much work to be done! https://t.co/mEUHpcKZK0"](https://mobile.twitter.com/gneubig/status/980796387225952257)
 - [accelerated_dl_pytorch/tutorial_presentation.ipynb at master · wlouhichi/accelerated_dl_pytorch](https://github.com/wlouhichi/accelerated_dl_pytorch/blob/master/tutorial_presentation.ipynb)
-- [Antonio Regalado on Twitter: "8/The DNA sequence of human genes varies between people. If you measure a lot of people's DNA and then give them an IQ test, you can look for variations linked to the test result. Each variant has a teeny tiny effect. But you can add them up into a "score". A polygenic score."](https://mobile.twitter.com/antonioregalado/status/980851080560078849
+- [Antonio Regalado on Twitter: "8/The DNA sequence of human genes varies between people. If you measure a lot of people's DNA and then give them an IQ test, you can look for variations linked to the test result. Each variant has a teeny tiny effect. But you can add them up into a "score". A polygenic score."](https://mobile.twitter.com/antonioregalado/status/980851080560078849)
 - https://arxiv.org/abs/1803.11175
 - https://twitter.com/Luke_Metz/status/980973688085389314
 - https://twitter.com/StatMLPapers/status/980971260053159936
