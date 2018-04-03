@@ -1,5 +1,6 @@
 ## 2
 
+- http://jamiemorgenstern.com/papers/datasheet.pdf
 - [Learn | Kaggle](https://www.kaggle.com/learn/overview)
 - [Twist Bioscience Completes $50 Million Financing to Fuel Advancement of Digital Storage in DNA and Drug Discovery - SynBioBeta](https://synbiobeta.com/twist-bioscience-completes-50-million-financing-digital-storage-in-dna-drug-discovery/?utm_content=bufferb4566&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer)
 - [Deep Learning for Recommender Systems](https://www.slideshare.net/mobile/justinbasilico/deep-learning-for-recommender-systems-92331718)
