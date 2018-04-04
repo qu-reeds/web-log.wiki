@@ -65,3 +65,13 @@ fail
 - [[1803.11175] Universal Sentence Encoder]([object HTMLSpanElement])
 ...
 ---
+- [Institutional research is flawed. I’m teaming with Endpoints to help democratize it. – Endpoints News](https://endpts.com/institutional-research-is-flawed-im-teaming-with-endpoints-to-help-democratize-it/)
+- [CS224n: Natural Language Processing with Deep Learning](http://web.stanford.edu/class/cs224n/reports.html)
+- [Stanford NLP Group on Twitter: "Final project reports for CS224N: Natural Processing with Deep Learning are up. Lots of amazing work! Incredible students. https://t.co/t42krROZb6"](https://mobile.twitter.com/stanfordnlp/status/981510803273801729)
+- [J. AI Research-JAIR on Twitter: "New Article: When Subgraph Isomorphism is Really Hard, and Why This Matters for Graph Databases https://t.co/2ikVUcvvtN"](https://mobile.twitter.com/JAIR_Editor/status/979622289086951424)
+- [Nuit Blanche: Paris Machine Learning Meetup Newsletter, Avril 2018: “Be the change you wish to see in the world” [In French]](http://nuit-blanche.blogspot.co.uk/2018/04/paris-machine-learning-meetup.html?m=1)
+- [Igor Carron on Twitter: "#NuitBlanche Paris Machine Learning #Meetup Newsletter, Avril 2018: “Be the change you wish… https://t.co/bCKBOAr3hJ"](https://mobile.twitter.com/IgorCarron/status/981400502146682881)
+- [machine-learning-cheat-sheet/README.md at master · soulmachine/machine-learning-cheat-sheet](https://github.com/soulmachine/machine-learning-cheat-sheet/blob/master/README.md)
+- [PubMed/pubmedcommons.md at master · neilfws/PubMed](https://github.com/neilfws/PubMed/blob/master/commons/code/R/pubmedcommons.md)
+- [Deep Learning Best Practices (1) — Weight Initialization](https://towardsdatascience.com/deep-learning-best-practices-1-weight-initialization-14e5c0295b94)
+- [Jupyter Notebook Viewer](https://nbviewer.jupyter.org/github/groverpr/learn_python_libraries/blob/master/pandas/pandas_cheatsheet.ipynb)
