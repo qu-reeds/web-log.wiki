@@ -75,3 +75,4 @@ fail
 - [PubMed/pubmedcommons.md at master · neilfws/PubMed](https://github.com/neilfws/PubMed/blob/master/commons/code/R/pubmedcommons.md)
 - [Deep Learning Best Practices (1) — Weight Initialization](https://towardsdatascience.com/deep-learning-best-practices-1-weight-initialization-14e5c0295b94)
 - [Jupyter Notebook Viewer](https://nbviewer.jupyter.org/github/groverpr/learn_python_libraries/blob/master/pandas/pandas_cheatsheet.ipynb)
+- https://towardsdatascience.com/speeding-up-your-code-1-the-example-of-the-mean-shift-clustering-in-poincaré-ball-space-d46169bfdfc8
