@@ -46,3 +46,22 @@
 - http://www.kyoolee.net/From_Modernism_to_Hypermodernism_and_Beyond_-_Interview_with_Paul_Virilio.pdf
 - http://www.ctheory.net/articles.aspx?id=133
 - http://www.ctheory.net/pi2a.asp
+
+## 4
+
+fail
+...
+- [Thomas Kipf on Twitter: "New paper on learning hyperspherical latent spaces: Hyperspherical Variational Auto-Encoders (with @im_td, L. Falorsi, @nicola_decao, @jmtomczak). Useful trick for learning node embeddings in graphs and for semi-supervised learning. https://t.co/3MVvG2UZRa https://t.co/emHUHJf1ss"]([object HTMLSpanElement])
+- [fastml extra on Twitter: "Randomer Forests: https://t.co/Hpz27zBBY7 R code: https://t.co/xtVWD5Rk0d"]([object HTMLSpanElement])
+- [Review: Rob Coley on Nonhuman Photography by Joanna Zylinska – Media Theory]([object HTMLSpanElement])
+- [Book review: Nonhuman Photography – We Make Money Not Art]([object HTMLSpanElement])
+- [Review: Rob Coley on Nonhuman Photography by Joanna Zylinska – Media Theory]([object HTMLSpanElement])
+- [Gene transfers can date the tree of life | Nature Ecology & Evolution]([object HTMLSpanElement])
+- [Philip Düe on Twitter: "A 100+ pages Machine Learning review for physicists was just published on arXiv: https://t.co/tl8fcpkc4p The 20 accompanying Python notebooks can be found here: https://t.co/sBcrOGdM9M"]([object HTMLSpanElement])
+- [[1803.08823] A high-bias, low-variance introduction to Machine Learning for physicists]([object HTMLSpanElement])
+- [roomfinder/rooms.py at master · eonlight/roomfinder]([object HTMLSpanElement])
+- [Systems and Software for Machine Learning at Scale with Jeff Dean]([object HTMLSpanElement])
+- [Module google/universal-sentence-encoder/1  |  TensorFlow]([object HTMLSpanElement])
+- [[1803.11175] Universal Sentence Encoder]([object HTMLSpanElement])
+...
+---
