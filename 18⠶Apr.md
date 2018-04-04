@@ -76,3 +76,8 @@ fail
 - [Deep Learning Best Practices (1) — Weight Initialization](https://towardsdatascience.com/deep-learning-best-practices-1-weight-initialization-14e5c0295b94)
 - [Jupyter Notebook Viewer](https://nbviewer.jupyter.org/github/groverpr/learn_python_libraries/blob/master/pandas/pandas_cheatsheet.ipynb)
 - https://towardsdatascience.com/speeding-up-your-code-1-the-example-of-the-mean-shift-clustering-in-poincaré-ball-space-d46169bfdfc8
+- https://medium.com/@williamkoehrsen/random-forest-simple-explanation-377895a60d2d
+- https://towardsdatascience.com/random-forest-in-python-24d0893d51c0
+- https://towardsdatascience.com/improving-random-forest-in-python-part-1-893916666cd
+- https://chrisalbon.com/#machine_learning
+- http://parrt.cs.usfca.edu/doc/rf-importance/index.html
