@@ -81,3 +81,5 @@ fail
 - https://towardsdatascience.com/improving-random-forest-in-python-part-1-893916666cd
 - https://chrisalbon.com/#machine_learning
 - http://parrt.cs.usfca.edu/doc/rf-importance/index.html
+- https://graphics.pixar.com/library/DeepCompositing/paper.pdf
+- https://thesocietypages.org/cyborgology/2018/04/04/will-cambridge-analytica-spark-a-data-reformation/
