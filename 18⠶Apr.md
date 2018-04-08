@@ -210,3 +210,4 @@ fail
 - https://github.com/keon/awesome-nlp#user-content-python
 - https://github.com/dfm/tf-tutorial/blob/master/worksheet.ipynb
 - https://jaan.io/what-is-variational-autoencoder-vae-tutorial/
+- https://www.dataquest.io/blog/introduction-to-ensembles/
