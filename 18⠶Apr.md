@@ -203,3 +203,10 @@ fail
 - [Dyaa Albakour on Twitter: "The proceedings of the NewsIR'18 workshop in @ecir2018 is now online https://t.co/LQ8jYqRCny (12 out of 19 submissions were accepted) Thanks to all the authors and the programme committee and see you next Monday in Grenoble https://t.co/tKVDjVBXN7"](https://mobile.twitter.com/dyaaa/status/976184817455980545)
 - [How to build a simple text classifier with TF-Hub  |  TensorFlow](https://www.tensorflow.org/tutorials/text_classification_with_tf_hub)
 - [Visualizing Beethoven’s Oeuvre, Part I: Scraping and cleaning data from IMSLP](https://towardsdatascience.com/visualizing-beethovens-oeuvre-part-i-scraping-and-cleaning-data-from-imslp-77ecb124002d)
+---
+- https://medium.com/@almeidneto/sound-pattern-recognition-with-python-9aff69edce5d
+- https://research.googleblog.com/2018/04/mobilenetv2-next-generation-of-on.html
+- https://www.tensorflow.org/performance/datasets_performance
+- https://github.com/keon/awesome-nlp#user-content-python
+- https://github.com/dfm/tf-tutorial/blob/master/worksheet.ipynb
+- https://jaan.io/what-is-variational-autoencoder-vae-tutorial/
