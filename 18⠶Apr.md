@@ -211,3 +211,64 @@ fail
 - https://github.com/dfm/tf-tutorial/blob/master/worksheet.ipynb
 - https://jaan.io/what-is-variational-autoencoder-vae-tutorial/
 - https://www.dataquest.io/blog/introduction-to-ensembles/
+
+## 9
+
+* [China’s big city populations shrink as caps take effect](https://www.ft.com/content/be687eea-2790-11e8-b27e-cc62a39d57a0)
+* [metric-learning-with-adaptive-density-discrimination.pdf](https://research.fb.com/wp-content/uploads/2016/05/metric-learning-with-adaptive-density-discrimination.pdf?)
+* [Autoencoding Variational Inference For Topic Models | OpenReview](https://openreview.net/forum?id=BybtVK9lg)
+* [[1802.08773] GraphRNN: A Deep Generative Model for Graphs](https://arxiv.org/abs/1802.08773)
+* [GitHub - ethanfetaya/NRI: Neural relational inference for interacting systems - pytorch](https://github.com/ethanfetaya/nri)
+* [GitHub - adambielski/siamese-triplet: Siamese and triplet networks with online pair/triplet mining in PyTorch](https://github.com/adambielski/siamese-triplet)
+* [Documents](https://m-clark.github.io/documents/)
+* [Research Blog: Using Evolutionary AutoML to Discover Neural Network Architectures](https://research.googleblog.com/2018/03/using-evolutionary-automl-to-discover.html)
+* [Starting afresh: How entrepreneurship is transforming the lives of resettled refugees - The Centre for Entrepreneurs](https://centreforentrepreneurs.org/cfe-research/starting-afresh-how-entrepreneurship-is-transforming-the-lives-of-resettled-refugees/)
+* [Integrate Neo4j with RDKit for the Google Summer of Code [2018]](https://neo4j.com/blog/integrate-neo4j-rdkit-google-summer-of-code/)
+* [A BRIEF OVERVIEW OF PERMUTATION TESTING WITH EXAMPLES - organization for human brain mapping](https://www.ohbmbrainmappingblog.com/blog/a-brief-overview-of-permutation-testing-with-examples)
+* [GitHub - higgsfield/RL-Adventure: Pytorch easy-to-follow step-by-step Deep Q Learning tutorial with clean readable code.](https://github.com/higgsfield/RL-Adventure)
+* [Get Started with Eager Execution  |  TensorFlow](https://www.tensorflow.org/get_started/eager)
+* [Introduction to optimization algorithms](http://fa.bianp.net/teaching/2018/eecs227at/introduction.html)
+* [Visualizing TensorFlow's streaming shufflers](http://www.moderndescartes.com/essays/shuffle_viz/)
+* [Tutorial - What is a variational autoencoder? – Jaan Altosaar](https://jaan.io/what-is-variational-autoencoder-vae-tutorial/)
+
+## 10
+
+* [Information Fiduciaries and the First Amendment by Jack M. Balkin :: SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2675270)
+* [Balkinization: Mark Zuckerberg Announces that Facebook is an Information Fiduciary](https://balkin.blogspot.co.uk/2018/03/mark-zuckerberg-announces-that-facebook.html)
+* [A Grand Bargain to Make Tech Companies Trustworthy - The Atlantic](https://www.theatlantic.com/technology/archive/2016/10/information-fiduciary/502346/)
+* [Balkinization: Information Fiduciaries in the Digital Age](https://balkin.blogspot.co.uk/2014/03/information-fiduciaries-in-digital-age.html)
+* [Information Fuduciaries | Noah Brier dot Com](https://www.noahbrier.com/archives/2018/04/information-fuduciaries/)
+
+## 11
+
+* [Emmanuel Macron et le « soft power » de l’art](http://www.lemonde.fr/arts/article/2018/04/11/emmanuel-macron-et-le-soft-power-de-l-art_5283797_1655012.html)
+* [Facebook, leur monstre chéri | Arrêt sur images](https://www.arretsurimages.net/chroniques/le-matinaute/facebook-leur-monstre-cheri)
+* [Rapport 2016-1017 de l’administrateur général des données: La donnée comme infrastructure essentielle | Administrateur Général des Données](https://agd.data.gouv.fr/2018/04/10/rapport-2016-1017-de-ladministrateur-general-des-donnees-la-donnee-comme-infrastructure-essentielle/)
+
+## 12
+
+* [Loi n° 2008 – 12 sur la Protection des données à caractère personnel - sn009fr.pdf](http://www.wipo.int/edocs/lexdocs/laws/fr/sn/sn009fr.pdf)
+* [Facebook-backed lawmakers are pushing to gut privacy law - The Verge](https://www.theverge.com/2018/4/10/17218756/facebook-biometric-privacy-lobbying-bipa-illinois)
+* [Demos](https://magenta.tensorflow.org/demos#colab-notebooks)
+* [christophM/iml: iml: interpretable machine learning R package](https://github.com/christophM/iml)
+* [iodide-project/pyodide: Support for Python in Iodide](https://github.com/iodide-project/pyodide/)
+* [Information Fuduciaries | Noah Brier dot Com](https://www.noahbrier.com/archives/2018/04/information-fuduciaries/)
+* [Total Information Awareness - Wikipedia](https://en.wikipedia.org/wiki/Total_Information_Awareness)
+* [Meaningful interaction](https://tinyletter.com/robhorning/letters/meaningful-interaction)
+* [thomasp85/transformr: Smooth Polygon Transformations](https://github.com/thomasp85/transformr#transformr)
+* [The Cross-Product - PataBlog](http://patapom.com/blog/Math/CrossProduct/)
+* [1804.02465.pdf](https://arxiv.org/pdf/1804.02465.pdf)
+* [Bharath Ramsundar on Twitter: "I'm excited to announce that @deep_chem 2.0 has just been released! We've significantly refactored and extended our TensorGraph framework (built on @TensorFlow) to let us support more deep learning chem/bio/science applications. Please check it out! https://t.co/fYiouJbldT"](https://twitter.com/rbhar90/status/970062110867652608)
+* [max munnecke on Twitter: "New Jupyter notebook on topic modelling with SpaCy, Gensim and Textacy. Combining 'Termite Plot' and 'pyLDAvis' visualizations makes sense when evaluating topic models. Try out the notebook: https://t.co/0o0FEOAl20 #dataviz #nlp #digitalhumanities @gensim_py @stanfordnlp @uwdata… https://t.co/gBoQLe6vqi"](https://twitter.com/maxmunnecke/status/970008694783176704)
+* [fomorians/tfstage: TFStage: TensorFlow Project Scaffolding](https://github.com/fomorians/tfstage)
+* [(((λ()(λ() 'yoav)))) on Twitter: "Very important read for people who try to use word-embeddings to learn something about corpora or word usage.… "](https://twitter.com/yoavgo/status/969623605775601664)
+* [Thang Luong on Twitter: "Excited to share a new work by #GoogleAI resident @thtrieu_ (with @iamandrewdai, me, & Quoc Le) on training very long RNNs (up to 16K long). See paper for extreme cases of zero or little backprop on RNNs ;) https://t.co/ssLAiWUiQW… https://t.co/NX3qkr9VyL"](https://twitter.com/lmthang/status/969389594448818177)
+* [xbresson/CE9010_2018: Python codes for CE9010: Introduction to Data Science, Semester 2 2017/18](https://github.com/xbresson/CE9010_2018)
+* [Understanding point-in-polygon / Observable](https://beta.observablehq.com/@tmcw/understanding-point-in-polygon)
+* [Gérard Biau on Twitter: "Accelerated Gradient Boosting https://t.co/ke0GkuoCOe"](https://twitter.com/gerardbiau/status/971287427200569344)
+* [Thomas G. Dietterich on Twitter: "I just published “Reflections on Innateness in Machine Learning” https://t.co/gAOYxmgxiN"](https://twitter.com/tdietterich/status/971175215911899141)
+* [Shimon Whiteson on Twitter: "Our latest paper is the fruit of a new collaboration with @oxfordrobots: hierarchical learning from demonstration: weakly supervising the demonstrations enables zero-shot learning for robots https://t.co/NLaWmg8n4p @KyriacosShiarli @IngmarPosner @markus_with_k @whi_rl"](https://twitter.com/shimon8282/status/971310121203781633)
+* [WhiRL on Twitter: ""TACO: Learning Task Decomposition via Temporal Alignment for Control" - K. Shiarli @KyriacosShiarli, M. Wulfmeier @markus_with_k, S. Salter, S. Whiteson @shimon8282, I. Posner @IngmarPosner https://t.co/B6yHO8Y5ZX… https://t.co/70qIWoYo2I"](https://twitter.com/whi_rl/status/971384847624261634)
+* [Christian Szegedy on Twitter: "interesting simulation. Is correlation of the conclusion with real life observations a lucky coincident, or are these mechanisms at play?… https://t.co/SeMJ0aky1L"](https://twitter.com/ChrSzegedy/status/971218660919468032)
+* [Sander Dieleman on Twitter: ""We conclude that the common association between sequence modeling and recurrent nets should be reconsidered, and convolutional nets should be regarded as a natural starting point for sequence modeling tasks." Great to see more work in this direction! https://t.co/ympHD2Hhup… https://t.co/HiQtIMCxRs"](https://twitter.com/sedielem/status/970992994974404608)
+* [Christian Wolf on Twitter: "Computer Science was always a pure field like Mathematics, but with Deep Learning it recently became experimental science. People are studying what neural nets learn from large scale datasets or environments as if they were rats. Excellent paper #iclr2018, https://t.co/duKvS49qxA… https://t.co/Ken4eRzVRJ"](https://twitter.com/chriswolfvision/status/970920265839468544)
